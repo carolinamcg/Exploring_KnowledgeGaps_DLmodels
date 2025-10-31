@@ -1,0 +1,23 @@
+2024-07-03 15:05:25,950 - root - INFO -  -> Loading MNIST train dataset with 'as gap'=True
+2024-07-03 15:05:26,048 - root - INFO -  ------------------ Model type: HumbleModel_resnet_nopenal-resnet18 -----------------------------
+2024-07-03 15:05:26,048 - root - INFO - Model parameters: 
+2024-07-03 15:05:26,048 - root - INFO - lr: 0.001
+2024-07-03 15:05:26,049 - root - INFO - batch_size: 32
+2024-07-03 15:05:26,049 - root - INFO - epoch_freq: 40
+2024-07-03 15:05:26,049 - root - INFO - patience: 10
+2024-07-03 15:05:26,049 - root - INFO - min_delta: 0
+2024-07-03 15:05:26,049 - root - INFO - scheduler: False
+2024-07-03 15:05:26,049 - root - INFO - scheduler_step_size: None
+2024-07-03 15:05:26,049 - root - INFO - scheduler_gamma: None
+2024-07-03 15:05:26,049 - root - INFO - epochs: 200
+2024-07-03 15:05:26,049 - root - INFO - model_params: {'d_model': 512, 'large_logits_penal': 0, 'actfun_a': 5, 'actfun_b': 1, 'n_classes': 10}
+2024-07-03 15:05:26,049 - root - INFO - encoder_params: {'d_model': 512}
+2024-07-03 15:05:26,049 - root - INFO - val_size: 0.2
+2024-07-03 15:05:26,049 - root - INFO - train_dataset: cifar10
+2024-07-03 15:05:26,119 - root - INFO - None
+2024-07-03 15:07:13,015 - root - INFO - No of times the model predicted 1 class: 0.72225; multiple classes: 0.00011666666666666667; no class: 0.27763333333333334
+2024-07-03 15:07:13,015 - root - INFO - One Pred logits range: [0.2307111918926239, 0.999957263469696]
+Multi Preds logits range: [0.921599268913269, 0.999164879322052]
+None Preds logits range: [1.000016450881958, 2.245589256286621]
+2024-07-03 15:07:13,032 - root - INFO - Mean 'probability' of predicted classes when only one class was predicted: 0.8024078607559204
+

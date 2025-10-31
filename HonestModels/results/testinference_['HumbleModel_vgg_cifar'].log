@@ -1,0 +1,35 @@
+2024-11-04 09:49:04,155 - root - INFO -  -> Loading cifar10 test dataset with 'as gap'=False
+2024-11-04 09:49:04,436 - root - INFO -  ------------------ Model type: HumbleModel_vgg_cifar-vgg16 -----------------------------
+2024-11-04 09:49:04,436 - root - INFO - Model parameters: 
+2024-11-04 09:49:04,436 - root - INFO - lr: 0.001
+2024-11-04 09:49:04,436 - root - INFO - batch_size: 32
+2024-11-04 09:49:04,436 - root - INFO - epoch_freq: 40
+2024-11-04 09:49:04,436 - root - INFO - patience: 10
+2024-11-04 09:49:04,436 - root - INFO - min_delta: 0
+2024-11-04 09:49:04,436 - root - INFO - scheduler: False
+2024-11-04 09:49:04,436 - root - INFO - scheduler_step_size: None
+2024-11-04 09:49:04,437 - root - INFO - scheduler_gamma: None
+2024-11-04 09:49:04,437 - root - INFO - epochs: 200
+2024-11-04 09:49:04,437 - root - INFO - model_params: {'d_model': 512, 'large_logits_penal': 0, 'actfun_a': 5, 'actfun_b': 1, 'n_classes': 10}
+2024-11-04 09:49:04,437 - root - INFO - encoder_params: {'d_model': 512}
+2024-11-04 09:49:04,437 - root - INFO - val_size: 0.2
+2024-11-04 09:49:04,437 - root - INFO - train_dataset: cifar10
+2024-11-04 09:49:04,501 - root - INFO - None
+2024-11-04 09:49:14,969 - root - INFO - No of times the model predicted 1 class: 0.7798; multiple classes: 0.0001; no class: 0.2201
+2024-11-04 09:49:14,969 - root - INFO - One Pred logits range: [0.23419661819934845, 0.9999409317970276]
+Multi Preds logits range: [0.9706642627716064, 0.9750012755393982]
+None Preds logits range: [1.0001314878463745, 2.672523021697998]
+2024-11-04 09:49:14,971 - root - INFO - Mean 'probability' of predicted classes when only one class was predicted: 0.8243734240531921
+
+2024-11-04 09:49:14,972 - root - INFO - Gini coeff for Single pred:
+[min,max]=[(0.5390619697528689, 0.8983821411584035)];
+[mean-std, mean+std]=0.7530602826996496, 0.8882401693167542
+
+2024-11-04 09:49:14,972 - root - INFO - Gini coeff for Multi pred:
+[min,max]=[(0.750169429072958, 0.750169429072958)];
+[mean-std, mean+std]=0.750169429072958, 0.750169429072958
+
+2024-11-04 09:49:14,972 - root - INFO - Gini coeff for None pred:
+[min,max]=[(0.1890963291878113, 0.8508735961633054)];
+[mean-std, mean+std]=0.5221109400947546, 0.709337290663407
+

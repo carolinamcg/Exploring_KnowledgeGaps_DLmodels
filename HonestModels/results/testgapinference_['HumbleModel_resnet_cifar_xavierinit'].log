@@ -1,0 +1,101 @@
+2025-08-27 15:05:03,472 - root - INFO -  -> Loading MNIST test dataset with 'as gap'=True
+2025-08-27 15:05:03,555 - root - INFO -  ------------------ Model type: HumbleModel_resnet_cifar_xavierinit-resnet18 -----------------------------
+2025-08-27 15:05:03,555 - root - INFO - Model parameters: 
+2025-08-27 15:05:03,555 - root - INFO - lr: 0.01
+2025-08-27 15:05:03,555 - root - INFO - batch_size: 32
+2025-08-27 15:05:03,555 - root - INFO - epoch_freq: 40
+2025-08-27 15:05:03,556 - root - INFO - patience: 10
+2025-08-27 15:05:03,556 - root - INFO - min_delta: 0
+2025-08-27 15:05:03,556 - root - INFO - scheduler: False
+2025-08-27 15:05:03,556 - root - INFO - scheduler_step_size: None
+2025-08-27 15:05:03,556 - root - INFO - scheduler_gamma: None
+2025-08-27 15:05:03,556 - root - INFO - epochs: 200
+2025-08-27 15:05:03,556 - root - INFO - model_params: {'d_model': 512, 'large_logits_penal': 0, 'actfun_a': 5, 'actfun_b': 1, 'n_classes': 10}
+2025-08-27 15:05:03,556 - root - INFO - encoder_params: {'d_model': 512}
+2025-08-27 15:05:03,556 - root - INFO - val_size: 0.2
+2025-08-27 15:05:03,556 - root - INFO - train_dataset: cifar10
+2025-08-27 15:05:03,631 - root - INFO - None
+2025-08-27 15:05:28,563 - root - INFO - No of times the model predicted 1 class: 0.6994; multiple classes: 0.0005; no class: 0.3001
+2025-08-27 15:05:28,563 - root - INFO - One Pred logits range: [0.17691704630851746, 0.9999301433563232]
+Multi Preds logits range: [0.9000534415245056, 0.9987351894378662]
+None Preds logits range: [1.0003278255462646, 2.4168035984039307]
+2025-08-27 15:05:28,565 - root - INFO - Mean 'probability' of predicted classes when only one class was predicted: 0.8078815937042236
+
+2025-08-27 15:05:28,565 - root - INFO - Gini coeff for Single pred:
+[min,max]=[(0.5777934893368145, 0.8972194862748899)];
+[mean-std, mean+std]=0.7597494886812342, 0.8730153707482069
+
+2025-08-27 15:05:28,565 - root - INFO - Gini coeff for Multi pred:
+[min,max]=[(0.7236051204724661, 0.7810344524714655)];
+[mean-std, mean+std]=0.7414800119836904, 0.7835414577243964
+
+2025-08-27 15:05:28,566 - root - INFO - Gini coeff for None pred:
+[min,max]=[(0.3191547262765573, 0.8106823955098085)];
+[mean-std, mean+std]=0.5660120564196163, 0.7215778709210272
+
+2025-08-27 15:48:43,363 - root - INFO -  -> Loading MNIST test dataset with 'as gap'=True
+2025-08-27 15:48:43,425 - root - INFO -  ------------------ Model type: HumbleModel_resnet_cifar_xavierinit-resnet18 -----------------------------
+2025-08-27 15:48:43,425 - root - INFO - Model parameters: 
+2025-08-27 15:48:43,425 - root - INFO - lr: 0.1
+2025-08-27 15:48:43,425 - root - INFO - batch_size: 32
+2025-08-27 15:48:43,425 - root - INFO - epoch_freq: 40
+2025-08-27 15:48:43,426 - root - INFO - patience: 10
+2025-08-27 15:48:43,426 - root - INFO - min_delta: 0
+2025-08-27 15:48:43,426 - root - INFO - scheduler: False
+2025-08-27 15:48:43,426 - root - INFO - scheduler_step_size: None
+2025-08-27 15:48:43,426 - root - INFO - scheduler_gamma: None
+2025-08-27 15:48:43,426 - root - INFO - epochs: 50
+2025-08-27 15:48:43,426 - root - INFO - model_params: {'d_model': 512, 'large_logits_penal': 0, 'actfun_a': 5, 'actfun_b': 1, 'n_classes': 10}
+2025-08-27 15:48:43,426 - root - INFO - encoder_params: {'d_model': 512}
+2025-08-27 15:48:43,426 - root - INFO - val_size: 0.2
+2025-08-27 15:48:43,426 - root - INFO - train_dataset: cifar10
+2025-08-27 15:48:43,499 - root - INFO - None
+2025-08-27 15:49:06,135 - root - INFO - No of times the model predicted 1 class: 0.4814; multiple classes: 0.0009; no class: 0.5177
+2025-08-27 15:49:06,135 - root - INFO - One Pred logits range: [0.29909923672676086, 0.9998699426651001]
+Multi Preds logits range: [0.8751993179321289, 0.9956257343292236]
+None Preds logits range: [1.000077486038208, 2.411212205886841]
+2025-08-27 15:49:06,137 - root - INFO - Mean 'probability' of predicted classes when only one class was predicted: 0.7317793965339661
+
+2025-08-27 15:49:06,137 - root - INFO - Gini coeff for Single pred:
+[min,max]=[(0.5784028738773805, 0.8956663545888651)];
+[mean-std, mean+std]=0.728080207335713, 0.8487520216253391
+
+2025-08-27 15:49:06,137 - root - INFO - Gini coeff for Multi pred:
+[min,max]=[(0.7261748982675853, 0.7824369358817932)];
+[mean-std, mean+std]=0.7328687854431325, 0.7693726227356831
+
+2025-08-27 15:49:06,138 - root - INFO - Gini coeff for None pred:
+[min,max]=[(0.23399430630349666, 0.8213305633655578)];
+[mean-std, mean+std]=0.5120883420907026, 0.690531808818098
+
+2025-08-27 16:40:49,552 - root - INFO -  -> Loading MNIST test dataset with 'as gap'=True
+2025-08-27 16:40:49,650 - root - INFO -  ------------------ Model type: HumbleModel_resnet_cifar_xavierinit-resnet18 -----------------------------
+2025-08-27 16:40:49,650 - root - INFO - Model parameters: 
+2025-08-27 16:40:49,650 - root - INFO - lr: 0.1
+2025-08-27 16:40:49,650 - root - INFO - batch_size: 32
+2025-08-27 16:40:49,650 - root - INFO - epoch_freq: 40
+2025-08-27 16:40:49,650 - root - INFO - patience: 10
+2025-08-27 16:40:49,650 - root - INFO - min_delta: 0
+2025-08-27 16:40:49,650 - root - INFO - scheduler: False
+2025-08-27 16:40:49,650 - root - INFO - scheduler_step_size: None
+2025-08-27 16:40:49,650 - root - INFO - scheduler_gamma: None
+2025-08-27 16:40:49,650 - root - INFO - epochs: 50
+2025-08-27 16:40:49,650 - root - INFO - model_params: {'d_model': 512, 'large_logits_penal': 0, 'actfun_a': 5, 'actfun_b': 1, 'n_classes': 10}
+2025-08-27 16:40:49,650 - root - INFO - encoder_params: {'d_model': 512}
+2025-08-27 16:40:49,651 - root - INFO - val_size: 0.2
+2025-08-27 16:40:49,651 - root - INFO - train_dataset: cifar10
+2025-08-27 16:40:49,733 - root - INFO - None
+2025-08-27 16:41:14,171 - root - INFO - No of times the model predicted 1 class: 0.5363; multiple classes: 0.0; no class: 0.4637
+2025-08-27 16:41:14,171 - root - INFO - One Pred logits range: [0.19408254325389862, 0.999808132648468]
+Multi Preds logits range: [1000, -1000]
+None Preds logits range: [1.000223994255066, 2.497659921646118]
+2025-08-27 16:41:14,173 - root - INFO - Mean 'probability' of predicted classes when only one class was predicted: 0.7691863775253296
+
+2025-08-27 16:41:14,173 - root - INFO - Gini coeff for Single pred:
+[min,max]=[(0.6230801226302116, 0.8976021118879898)];
+[mean-std, mean+std]=0.7559919723421255, 0.8679753099074649
+
+2025-08-27 16:41:14,173 - root - INFO - Gini coeff for None pred:
+[min,max]=[(0.2717215281876505, 0.8167250452500562)];
+[mean-std, mean+std]=0.49541342087516965, 0.7005721466297454
+

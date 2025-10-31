@@ -1,0 +1,880 @@
+2024-07-03 14:26:34,084 - root - INFO -  -> Loading cifar10 test dataset
+2024-07-03 14:26:34,349 - root - INFO -  ------------------ Model type: CockyModel_cnn_smaller-cnn -----------------------------
+2024-07-03 14:26:34,349 - root - INFO - Model parameters: 
+2024-07-03 14:26:34,349 - root - INFO - lr: 0.001
+2024-07-03 14:26:34,349 - root - INFO - batch_size: 32
+2024-07-03 14:26:34,349 - root - INFO - epoch_freq: 40
+2024-07-03 14:26:34,349 - root - INFO - patience: 10
+2024-07-03 14:26:34,349 - root - INFO - min_delta: 0
+2024-07-03 14:26:34,349 - root - INFO - scheduler: False
+2024-07-03 14:26:34,349 - root - INFO - scheduler_step_size: None
+2024-07-03 14:26:34,349 - root - INFO - scheduler_gamma: None
+2024-07-03 14:26:34,349 - root - INFO - epochs: 200
+2024-07-03 14:26:34,349 - root - INFO - model_params: {'d_model': 64, 'n_classes': 10}
+2024-07-03 14:26:34,349 - root - INFO - encoder_params: {'conv1': [16, 3, 1], 'conv2': [32, 3, 1], 'in_channels': 1, 'd_model': 64, 'dropout': False, 'silu': True, 'fc1_in': 1152}
+2024-07-03 14:26:34,349 - root - INFO - val_size: 0.2
+2024-07-03 14:26:34,349 - root - INFO - train_dataset: cifar10
+2024-07-03 14:26:34,421 - root - INFO - None
+2024-07-03 14:26:34,602 - root - INFO - Batch 0: 67.1875% of accuracy; Mean pred prob: 0.7220361232757568
+2024-07-03 14:26:34,613 - root - INFO - Batch 1: 68.75% of accuracy; Mean pred prob: 0.7821425199508667
+2024-07-03 14:26:34,622 - root - INFO - Batch 2: 78.125% of accuracy; Mean pred prob: 0.75098717212677
+2024-07-03 14:26:34,630 - root - INFO - Batch 3: 64.0625% of accuracy; Mean pred prob: 0.7693493366241455
+2024-07-03 14:26:34,640 - root - INFO - Batch 4: 73.4375% of accuracy; Mean pred prob: 0.787757158279419
+2024-07-03 14:26:34,649 - root - INFO - Batch 5: 73.4375% of accuracy; Mean pred prob: 0.7966176271438599
+2024-07-03 14:26:34,659 - root - INFO - Batch 6: 56.25% of accuracy; Mean pred prob: 0.7329409122467041
+2024-07-03 14:26:34,669 - root - INFO - Batch 7: 64.0625% of accuracy; Mean pred prob: 0.7359566688537598
+2024-07-03 14:26:34,678 - root - INFO - Batch 8: 73.4375% of accuracy; Mean pred prob: 0.795047402381897
+2024-07-03 14:26:34,688 - root - INFO - Batch 9: 71.875% of accuracy; Mean pred prob: 0.7666496634483337
+2024-07-03 14:26:34,696 - root - INFO - Batch 10: 67.1875% of accuracy; Mean pred prob: 0.7254250645637512
+2024-07-03 14:26:34,705 - root - INFO - Batch 11: 70.3125% of accuracy; Mean pred prob: 0.7782467603683472
+2024-07-03 14:26:34,714 - root - INFO - Batch 12: 64.0625% of accuracy; Mean pred prob: 0.7324727773666382
+2024-07-03 14:26:34,723 - root - INFO - Batch 13: 70.3125% of accuracy; Mean pred prob: 0.731387734413147
+2024-07-03 14:26:34,731 - root - INFO - Batch 14: 76.5625% of accuracy; Mean pred prob: 0.767579197883606
+2024-07-03 14:26:34,740 - root - INFO - Batch 15: 79.6875% of accuracy; Mean pred prob: 0.8014565706253052
+2024-07-03 14:26:34,750 - root - INFO - Batch 16: 70.3125% of accuracy; Mean pred prob: 0.7762294411659241
+2024-07-03 14:26:34,759 - root - INFO - Batch 17: 65.625% of accuracy; Mean pred prob: 0.7621641755104065
+2024-07-03 14:26:34,768 - root - INFO - Batch 18: 68.75% of accuracy; Mean pred prob: 0.7816643714904785
+2024-07-03 14:26:34,777 - root - INFO - Batch 19: 68.75% of accuracy; Mean pred prob: 0.7817554473876953
+2024-07-03 14:26:34,786 - root - INFO - Batch 20: 65.625% of accuracy; Mean pred prob: 0.7369890213012695
+2024-07-03 14:26:34,795 - root - INFO - Batch 21: 76.5625% of accuracy; Mean pred prob: 0.7645021677017212
+2024-07-03 14:26:34,804 - root - INFO - Batch 22: 70.3125% of accuracy; Mean pred prob: 0.7475467920303345
+2024-07-03 14:26:34,812 - root - INFO - Batch 23: 59.375% of accuracy; Mean pred prob: 0.7504671812057495
+2024-07-03 14:26:34,821 - root - INFO - Batch 24: 57.8125% of accuracy; Mean pred prob: 0.7182631492614746
+2024-07-03 14:26:34,829 - root - INFO - Batch 25: 68.75% of accuracy; Mean pred prob: 0.7826350927352905
+2024-07-03 14:26:34,838 - root - INFO - Batch 26: 70.3125% of accuracy; Mean pred prob: 0.7541592717170715
+2024-07-03 14:26:34,846 - root - INFO - Batch 27: 57.8125% of accuracy; Mean pred prob: 0.6880359649658203
+2024-07-03 14:26:34,855 - root - INFO - Batch 28: 59.375% of accuracy; Mean pred prob: 0.780719518661499
+2024-07-03 14:26:34,863 - root - INFO - Batch 29: 65.625% of accuracy; Mean pred prob: 0.7387774586677551
+2024-07-03 14:26:34,872 - root - INFO - Batch 30: 57.8125% of accuracy; Mean pred prob: 0.7236117124557495
+2024-07-03 14:26:34,880 - root - INFO - Batch 31: 70.3125% of accuracy; Mean pred prob: 0.7347028851509094
+2024-07-03 14:26:34,889 - root - INFO - Batch 32: 65.625% of accuracy; Mean pred prob: 0.7773903608322144
+2024-07-03 14:26:34,897 - root - INFO - Batch 33: 54.6875% of accuracy; Mean pred prob: 0.7335903644561768
+2024-07-03 14:26:34,905 - root - INFO - Batch 34: 75.0% of accuracy; Mean pred prob: 0.7768245935440063
+2024-07-03 14:26:34,914 - root - INFO - Batch 35: 62.5% of accuracy; Mean pred prob: 0.7234164476394653
+2024-07-03 14:26:34,922 - root - INFO - Batch 36: 75.0% of accuracy; Mean pred prob: 0.7592613697052002
+2024-07-03 14:26:34,930 - root - INFO - Batch 37: 70.3125% of accuracy; Mean pred prob: 0.7602500915527344
+2024-07-03 14:26:34,939 - root - INFO - Batch 38: 64.0625% of accuracy; Mean pred prob: 0.814752459526062
+2024-07-03 14:26:34,947 - root - INFO - Batch 39: 59.375% of accuracy; Mean pred prob: 0.717076301574707
+2024-07-03 14:26:34,956 - root - INFO - Batch 40: 64.0625% of accuracy; Mean pred prob: 0.7324010133743286
+2024-07-03 14:26:34,964 - root - INFO - Batch 41: 67.1875% of accuracy; Mean pred prob: 0.741640567779541
+2024-07-03 14:26:34,973 - root - INFO - Batch 42: 56.25% of accuracy; Mean pred prob: 0.795860767364502
+2024-07-03 14:26:34,981 - root - INFO - Batch 43: 59.375% of accuracy; Mean pred prob: 0.7358051538467407
+2024-07-03 14:26:34,990 - root - INFO - Batch 44: 75.0% of accuracy; Mean pred prob: 0.7050280570983887
+2024-07-03 14:26:34,999 - root - INFO - Batch 45: 71.875% of accuracy; Mean pred prob: 0.7841519117355347
+2024-07-03 14:26:35,008 - root - INFO - Batch 46: 70.3125% of accuracy; Mean pred prob: 0.7321910858154297
+2024-07-03 14:26:35,018 - root - INFO - Batch 47: 65.625% of accuracy; Mean pred prob: 0.7501205205917358
+2024-07-03 14:26:35,026 - root - INFO - Batch 48: 73.4375% of accuracy; Mean pred prob: 0.7915083765983582
+2024-07-03 14:26:35,035 - root - INFO - Batch 49: 64.0625% of accuracy; Mean pred prob: 0.7355877161026001
+2024-07-03 14:26:35,043 - root - INFO - Batch 50: 67.1875% of accuracy; Mean pred prob: 0.7656358480453491
+2024-07-03 14:26:35,052 - root - INFO - Batch 51: 70.3125% of accuracy; Mean pred prob: 0.8049044609069824
+2024-07-03 14:26:35,060 - root - INFO - Batch 52: 59.375% of accuracy; Mean pred prob: 0.6969479322433472
+2024-07-03 14:26:35,069 - root - INFO - Batch 53: 51.5625% of accuracy; Mean pred prob: 0.7370691895484924
+2024-07-03 14:26:35,077 - root - INFO - Batch 54: 68.75% of accuracy; Mean pred prob: 0.7601064443588257
+2024-07-03 14:26:35,085 - root - INFO - Batch 55: 76.5625% of accuracy; Mean pred prob: 0.8011038899421692
+2024-07-03 14:26:35,094 - root - INFO - Batch 56: 70.3125% of accuracy; Mean pred prob: 0.7826752662658691
+2024-07-03 14:26:35,102 - root - INFO - Batch 57: 76.5625% of accuracy; Mean pred prob: 0.7814376354217529
+2024-07-03 14:26:35,111 - root - INFO - Batch 58: 53.125% of accuracy; Mean pred prob: 0.7426701784133911
+2024-07-03 14:26:35,120 - root - INFO - Batch 59: 62.5% of accuracy; Mean pred prob: 0.7518026232719421
+2024-07-03 14:26:35,129 - root - INFO - Batch 60: 68.75% of accuracy; Mean pred prob: 0.7849382162094116
+2024-07-03 14:26:35,138 - root - INFO - Batch 61: 67.1875% of accuracy; Mean pred prob: 0.7805196046829224
+2024-07-03 14:26:35,146 - root - INFO - Batch 62: 65.625% of accuracy; Mean pred prob: 0.7530744671821594
+2024-07-03 14:26:35,154 - root - INFO - Batch 63: 70.3125% of accuracy; Mean pred prob: 0.7350723743438721
+2024-07-03 14:26:35,163 - root - INFO - Batch 64: 70.3125% of accuracy; Mean pred prob: 0.7594301104545593
+2024-07-03 14:26:35,171 - root - INFO - Batch 65: 81.25% of accuracy; Mean pred prob: 0.7534384727478027
+2024-07-03 14:26:35,180 - root - INFO - Batch 66: 67.1875% of accuracy; Mean pred prob: 0.7367298603057861
+2024-07-03 14:26:35,188 - root - INFO - Batch 67: 71.875% of accuracy; Mean pred prob: 0.7570499777793884
+2024-07-03 14:26:35,197 - root - INFO - Batch 68: 71.875% of accuracy; Mean pred prob: 0.7508795261383057
+2024-07-03 14:26:35,205 - root - INFO - Batch 69: 68.75% of accuracy; Mean pred prob: 0.7668979167938232
+2024-07-03 14:26:35,213 - root - INFO - Batch 70: 68.75% of accuracy; Mean pred prob: 0.7633172273635864
+2024-07-03 14:26:35,222 - root - INFO - Batch 71: 56.25% of accuracy; Mean pred prob: 0.6866066455841064
+2024-07-03 14:26:35,230 - root - INFO - Batch 72: 70.3125% of accuracy; Mean pred prob: 0.7672795057296753
+2024-07-03 14:26:35,239 - root - INFO - Batch 73: 70.3125% of accuracy; Mean pred prob: 0.7721267938613892
+2024-07-03 14:26:35,247 - root - INFO - Batch 74: 65.625% of accuracy; Mean pred prob: 0.7780520915985107
+2024-07-03 14:26:35,256 - root - INFO - Batch 75: 71.875% of accuracy; Mean pred prob: 0.775063693523407
+2024-07-03 14:26:35,264 - root - INFO - Batch 76: 70.3125% of accuracy; Mean pred prob: 0.7825238704681396
+2024-07-03 14:26:35,273 - root - INFO - Batch 77: 62.5% of accuracy; Mean pred prob: 0.722983717918396
+2024-07-03 14:26:35,282 - root - INFO - Batch 78: 71.875% of accuracy; Mean pred prob: 0.7355330586433411
+2024-07-03 14:26:35,291 - root - INFO - Batch 79: 64.0625% of accuracy; Mean pred prob: 0.7429213523864746
+2024-07-03 14:26:35,300 - root - INFO - Batch 80: 67.1875% of accuracy; Mean pred prob: 0.7551252245903015
+2024-07-03 14:26:35,309 - root - INFO - Batch 81: 56.25% of accuracy; Mean pred prob: 0.72908616065979
+2024-07-03 14:26:35,318 - root - INFO - Batch 82: 67.1875% of accuracy; Mean pred prob: 0.7178562879562378
+2024-07-03 14:26:35,327 - root - INFO - Batch 83: 62.5% of accuracy; Mean pred prob: 0.725084662437439
+2024-07-03 14:26:35,335 - root - INFO - Batch 84: 57.8125% of accuracy; Mean pred prob: 0.7508565187454224
+2024-07-03 14:26:35,344 - root - INFO - Batch 85: 60.9375% of accuracy; Mean pred prob: 0.7164917588233948
+2024-07-03 14:26:35,352 - root - INFO - Batch 86: 64.0625% of accuracy; Mean pred prob: 0.7042428255081177
+2024-07-03 14:26:35,360 - root - INFO - Batch 87: 68.75% of accuracy; Mean pred prob: 0.7694000005722046
+2024-07-03 14:26:35,369 - root - INFO - Batch 88: 71.875% of accuracy; Mean pred prob: 0.7045395374298096
+2024-07-03 14:26:35,377 - root - INFO - Batch 89: 70.3125% of accuracy; Mean pred prob: 0.7382876873016357
+2024-07-03 14:26:35,386 - root - INFO - Batch 90: 79.6875% of accuracy; Mean pred prob: 0.7481493949890137
+2024-07-03 14:26:35,394 - root - INFO - Batch 91: 59.375% of accuracy; Mean pred prob: 0.704537570476532
+2024-07-03 14:26:35,403 - root - INFO - Batch 92: 70.3125% of accuracy; Mean pred prob: 0.7441133260726929
+2024-07-03 14:26:35,411 - root - INFO - Batch 93: 70.3125% of accuracy; Mean pred prob: 0.7605792284011841
+2024-07-03 14:26:35,419 - root - INFO - Batch 94: 67.1875% of accuracy; Mean pred prob: 0.7157459855079651
+2024-07-03 14:26:35,428 - root - INFO - Batch 95: 71.875% of accuracy; Mean pred prob: 0.729691743850708
+2024-07-03 14:26:35,436 - root - INFO - Batch 96: 70.3125% of accuracy; Mean pred prob: 0.7108117341995239
+2024-07-03 14:26:35,444 - root - INFO - Batch 97: 71.875% of accuracy; Mean pred prob: 0.7416956424713135
+2024-07-03 14:26:35,453 - root - INFO - Batch 98: 71.875% of accuracy; Mean pred prob: 0.8154897689819336
+2024-07-03 14:26:35,461 - root - INFO - Batch 99: 65.625% of accuracy; Mean pred prob: 0.7418615221977234
+2024-07-03 14:26:35,470 - root - INFO - Batch 100: 65.625% of accuracy; Mean pred prob: 0.7726461291313171
+2024-07-03 14:26:35,478 - root - INFO - Batch 101: 67.1875% of accuracy; Mean pred prob: 0.7482825517654419
+2024-07-03 14:26:35,487 - root - INFO - Batch 102: 70.3125% of accuracy; Mean pred prob: 0.7396672368049622
+2024-07-03 14:26:35,495 - root - INFO - Batch 103: 65.625% of accuracy; Mean pred prob: 0.7109841108322144
+2024-07-03 14:26:35,503 - root - INFO - Batch 104: 67.1875% of accuracy; Mean pred prob: 0.7284719944000244
+2024-07-03 14:26:35,512 - root - INFO - Batch 105: 67.1875% of accuracy; Mean pred prob: 0.7439278364181519
+2024-07-03 14:26:35,520 - root - INFO - Batch 106: 64.0625% of accuracy; Mean pred prob: 0.772419810295105
+2024-07-03 14:26:35,529 - root - INFO - Batch 107: 62.5% of accuracy; Mean pred prob: 0.7018698453903198
+2024-07-03 14:26:35,537 - root - INFO - Batch 108: 57.8125% of accuracy; Mean pred prob: 0.7013490200042725
+2024-07-03 14:26:35,546 - root - INFO - Batch 109: 54.6875% of accuracy; Mean pred prob: 0.7341588735580444
+2024-07-03 14:26:35,554 - root - INFO - Batch 110: 71.875% of accuracy; Mean pred prob: 0.8018943071365356
+2024-07-03 14:26:35,562 - root - INFO - Batch 111: 73.4375% of accuracy; Mean pred prob: 0.7660738825798035
+2024-07-03 14:26:35,571 - root - INFO - Batch 112: 70.3125% of accuracy; Mean pred prob: 0.7542382478713989
+2024-07-03 14:26:35,579 - root - INFO - Batch 113: 71.875% of accuracy; Mean pred prob: 0.7315711975097656
+2024-07-03 14:26:35,588 - root - INFO - Batch 114: 78.125% of accuracy; Mean pred prob: 0.8104791641235352
+2024-07-03 14:26:35,596 - root - INFO - Batch 115: 57.8125% of accuracy; Mean pred prob: 0.6952319741249084
+2024-07-03 14:26:35,605 - root - INFO - Batch 116: 73.4375% of accuracy; Mean pred prob: 0.7933248281478882
+2024-07-03 14:26:35,613 - root - INFO - Batch 117: 71.875% of accuracy; Mean pred prob: 0.7572464346885681
+2024-07-03 14:26:35,621 - root - INFO - Batch 118: 70.3125% of accuracy; Mean pred prob: 0.784855842590332
+2024-07-03 14:26:35,630 - root - INFO - Batch 119: 70.3125% of accuracy; Mean pred prob: 0.7908810973167419
+2024-07-03 14:26:35,638 - root - INFO - Batch 120: 68.75% of accuracy; Mean pred prob: 0.7910143733024597
+2024-07-03 14:26:35,647 - root - INFO - Batch 121: 70.3125% of accuracy; Mean pred prob: 0.7407494783401489
+2024-07-03 14:26:35,655 - root - INFO - Batch 122: 65.625% of accuracy; Mean pred prob: 0.7638156414031982
+2024-07-03 14:26:35,663 - root - INFO - Batch 123: 65.625% of accuracy; Mean pred prob: 0.7378791570663452
+2024-07-03 14:26:35,672 - root - INFO - Batch 124: 64.0625% of accuracy; Mean pred prob: 0.7443519234657288
+2024-07-03 14:26:35,680 - root - INFO - Batch 125: 76.5625% of accuracy; Mean pred prob: 0.766997218132019
+2024-07-03 14:26:35,689 - root - INFO - Batch 126: 70.3125% of accuracy; Mean pred prob: 0.7237351536750793
+2024-07-03 14:26:35,697 - root - INFO - Batch 127: 68.75% of accuracy; Mean pred prob: 0.7378915548324585
+2024-07-03 14:26:35,705 - root - INFO - Batch 128: 73.4375% of accuracy; Mean pred prob: 0.8299810886383057
+2024-07-03 14:26:35,714 - root - INFO - Batch 129: 62.5% of accuracy; Mean pred prob: 0.7185449600219727
+2024-07-03 14:26:35,722 - root - INFO - Batch 130: 68.75% of accuracy; Mean pred prob: 0.7666417360305786
+2024-07-03 14:26:35,731 - root - INFO - Batch 131: 57.8125% of accuracy; Mean pred prob: 0.7596321105957031
+2024-07-03 14:26:35,740 - root - INFO - Batch 132: 59.375% of accuracy; Mean pred prob: 0.7121062874794006
+2024-07-03 14:26:35,748 - root - INFO - Batch 133: 70.3125% of accuracy; Mean pred prob: 0.761016845703125
+2024-07-03 14:26:35,756 - root - INFO - Batch 134: 57.8125% of accuracy; Mean pred prob: 0.7390500903129578
+2024-07-03 14:26:35,765 - root - INFO - Batch 135: 75.0% of accuracy; Mean pred prob: 0.7156699299812317
+2024-07-03 14:26:35,775 - root - INFO - Batch 136: 64.0625% of accuracy; Mean pred prob: 0.7362581491470337
+2024-07-03 14:26:35,784 - root - INFO - Batch 137: 62.5% of accuracy; Mean pred prob: 0.7279547452926636
+2024-07-03 14:26:35,792 - root - INFO - Batch 138: 73.4375% of accuracy; Mean pred prob: 0.7536619305610657
+2024-07-03 14:26:35,802 - root - INFO - Batch 139: 62.5% of accuracy; Mean pred prob: 0.735776424407959
+2024-07-03 14:26:35,810 - root - INFO - Batch 140: 71.875% of accuracy; Mean pred prob: 0.7696639895439148
+2024-07-03 14:26:35,819 - root - INFO - Batch 141: 65.625% of accuracy; Mean pred prob: 0.736655592918396
+2024-07-03 14:26:35,827 - root - INFO - Batch 142: 70.3125% of accuracy; Mean pred prob: 0.7473269701004028
+2024-07-03 14:26:35,836 - root - INFO - Batch 143: 75.0% of accuracy; Mean pred prob: 0.7842873930931091
+2024-07-03 14:26:35,844 - root - INFO - Batch 144: 64.0625% of accuracy; Mean pred prob: 0.7808948159217834
+2024-07-03 14:26:35,852 - root - INFO - Batch 145: 71.875% of accuracy; Mean pred prob: 0.7653393149375916
+2024-07-03 14:26:35,861 - root - INFO - Batch 146: 67.1875% of accuracy; Mean pred prob: 0.7556681632995605
+2024-07-03 14:26:35,869 - root - INFO - Batch 147: 56.25% of accuracy; Mean pred prob: 0.7198041677474976
+2024-07-03 14:26:35,878 - root - INFO - Batch 148: 67.1875% of accuracy; Mean pred prob: 0.7978619933128357
+2024-07-03 14:26:35,886 - root - INFO - Batch 149: 73.4375% of accuracy; Mean pred prob: 0.7799444794654846
+2024-07-03 14:26:35,895 - root - INFO - Batch 150: 60.9375% of accuracy; Mean pred prob: 0.7711955904960632
+2024-07-03 14:26:35,903 - root - INFO - Batch 151: 68.75% of accuracy; Mean pred prob: 0.7623955607414246
+2024-07-03 14:26:35,912 - root - INFO - Batch 152: 59.375% of accuracy; Mean pred prob: 0.7027385234832764
+2024-07-03 14:26:35,920 - root - INFO - Batch 153: 65.625% of accuracy; Mean pred prob: 0.7808247208595276
+2024-07-03 14:26:35,928 - root - INFO - Batch 154: 67.1875% of accuracy; Mean pred prob: 0.7711416482925415
+2024-07-03 14:26:35,937 - root - INFO - Batch 155: 67.1875% of accuracy; Mean pred prob: 0.752099871635437
+2024-07-03 14:26:35,944 - root - INFO - Batch 156: 62.5% of accuracy; Mean pred prob: 0.7716641426086426
+2024-07-03 14:26:35,944 - root - INFO - Accuracy: 67.296974522293
+2024-07-03 14:26:35,944 - root - INFO - Number of correctly predicted samples: 6732
+2024-07-03 14:26:35,975 - root - INFO -  -> Loading cifar10 test dataset
+2024-07-03 14:26:36,221 - root - INFO -  ------------------ Model type: HumbleModel_cnn_smaller-cnn -----------------------------
+2024-07-03 14:26:36,221 - root - INFO - Model parameters: 
+2024-07-03 14:26:36,221 - root - INFO - lr: 0.001
+2024-07-03 14:26:36,221 - root - INFO - batch_size: 32
+2024-07-03 14:26:36,221 - root - INFO - epoch_freq: 40
+2024-07-03 14:26:36,221 - root - INFO - patience: 10
+2024-07-03 14:26:36,221 - root - INFO - min_delta: 0
+2024-07-03 14:26:36,221 - root - INFO - scheduler: False
+2024-07-03 14:26:36,221 - root - INFO - scheduler_step_size: None
+2024-07-03 14:26:36,221 - root - INFO - scheduler_gamma: None
+2024-07-03 14:26:36,221 - root - INFO - epochs: 200
+2024-07-03 14:26:36,221 - root - INFO - model_params: {'d_model': 64, 'n_classes': 10, 'large_logits_penal': 0.3333333333333333, 'actfun_a': 5, 'actfun_b': 1}
+2024-07-03 14:26:36,221 - root - INFO - encoder_params: {'conv1': [16, 3, 1], 'conv2': [32, 3, 1], 'in_channels': 1, 'd_model': 64, 'dropout': False, 'silu': True, 'fc1_in': 1152}
+2024-07-03 14:26:36,221 - root - INFO - val_size: 0.2
+2024-07-03 14:26:36,221 - root - INFO - train_dataset: cifar10
+2024-07-03 14:26:36,222 - root - INFO - None
+2024-07-03 14:26:36,264 - root - INFO - Batch 0: 71.875% of accuracy; Mean pred prob: 0.6577357649803162
+2024-07-03 14:26:36,275 - root - INFO - Batch 1: 67.1875% of accuracy; Mean pred prob: 0.647867739200592
+2024-07-03 14:26:36,285 - root - INFO - Batch 2: 65.625% of accuracy; Mean pred prob: 0.6546010971069336
+2024-07-03 14:26:36,294 - root - INFO - Batch 3: 62.5% of accuracy; Mean pred prob: 0.645878255367279
+2024-07-03 14:26:36,302 - root - INFO - Batch 4: 71.875% of accuracy; Mean pred prob: 0.697170078754425
+2024-07-03 14:26:36,311 - root - INFO - Batch 5: 71.875% of accuracy; Mean pred prob: 0.6940338611602783
+2024-07-03 14:26:36,319 - root - INFO - Batch 6: 62.5% of accuracy; Mean pred prob: 0.6528471112251282
+2024-07-03 14:26:36,329 - root - INFO - Batch 7: 70.3125% of accuracy; Mean pred prob: 0.6445592045783997
+2024-07-03 14:26:36,338 - root - INFO - Batch 8: 75.0% of accuracy; Mean pred prob: 0.6874382495880127
+2024-07-03 14:26:36,347 - root - INFO - Batch 9: 78.125% of accuracy; Mean pred prob: 0.6879491209983826
+2024-07-03 14:26:36,355 - root - INFO - Batch 10: 65.625% of accuracy; Mean pred prob: 0.6386160850524902
+2024-07-03 14:26:36,364 - root - INFO - Batch 11: 64.0625% of accuracy; Mean pred prob: 0.6708793640136719
+2024-07-03 14:26:36,372 - root - INFO - Batch 12: 57.8125% of accuracy; Mean pred prob: 0.6700329780578613
+2024-07-03 14:26:36,381 - root - INFO - Batch 13: 73.4375% of accuracy; Mean pred prob: 0.6671443581581116
+2024-07-03 14:26:36,390 - root - INFO - Batch 14: 68.75% of accuracy; Mean pred prob: 0.6563464999198914
+2024-07-03 14:26:36,399 - root - INFO - Batch 15: 73.4375% of accuracy; Mean pred prob: 0.7195596098899841
+2024-07-03 14:26:36,408 - root - INFO - Batch 16: 71.875% of accuracy; Mean pred prob: 0.6440377235412598
+2024-07-03 14:26:36,418 - root - INFO - Batch 17: 67.1875% of accuracy; Mean pred prob: 0.6681578755378723
+2024-07-03 14:26:36,426 - root - INFO - Batch 18: 75.0% of accuracy; Mean pred prob: 0.6918660998344421
+2024-07-03 14:26:36,435 - root - INFO - Batch 19: 59.375% of accuracy; Mean pred prob: 0.6541403532028198
+2024-07-03 14:26:36,443 - root - INFO - Batch 20: 65.625% of accuracy; Mean pred prob: 0.6396479606628418
+2024-07-03 14:26:36,452 - root - INFO - Batch 21: 68.75% of accuracy; Mean pred prob: 0.664946436882019
+2024-07-03 14:26:36,460 - root - INFO - Batch 22: 75.0% of accuracy; Mean pred prob: 0.6556491851806641
+2024-07-03 14:26:36,469 - root - INFO - Batch 23: 70.3125% of accuracy; Mean pred prob: 0.6634210348129272
+2024-07-03 14:26:36,477 - root - INFO - Batch 24: 73.4375% of accuracy; Mean pred prob: 0.6379145383834839
+2024-07-03 14:26:36,486 - root - INFO - Batch 25: 67.1875% of accuracy; Mean pred prob: 0.6741963624954224
+2024-07-03 14:26:36,494 - root - INFO - Batch 26: 71.875% of accuracy; Mean pred prob: 0.6732404232025146
+2024-07-03 14:26:36,503 - root - INFO - Batch 27: 70.3125% of accuracy; Mean pred prob: 0.6476483941078186
+2024-07-03 14:26:36,511 - root - INFO - Batch 28: 67.1875% of accuracy; Mean pred prob: 0.6598517894744873
+2024-07-03 14:26:36,520 - root - INFO - Batch 29: 70.3125% of accuracy; Mean pred prob: 0.6722890734672546
+2024-07-03 14:26:36,528 - root - INFO - Batch 30: 59.375% of accuracy; Mean pred prob: 0.625008225440979
+2024-07-03 14:26:36,537 - root - INFO - Batch 31: 64.0625% of accuracy; Mean pred prob: 0.6353294253349304
+2024-07-03 14:26:36,545 - root - INFO - Batch 32: 71.875% of accuracy; Mean pred prob: 0.6771014332771301
+2024-07-03 14:26:36,554 - root - INFO - Batch 33: 73.4375% of accuracy; Mean pred prob: 0.6841011047363281
+2024-07-03 14:26:36,562 - root - INFO - Batch 34: 67.1875% of accuracy; Mean pred prob: 0.6798187494277954
+2024-07-03 14:26:36,571 - root - INFO - Batch 35: 64.0625% of accuracy; Mean pred prob: 0.626131534576416
+2024-07-03 14:26:36,579 - root - INFO - Batch 36: 67.1875% of accuracy; Mean pred prob: 0.6754575371742249
+2024-07-03 14:26:36,588 - root - INFO - Batch 37: 71.875% of accuracy; Mean pred prob: 0.7132281064987183
+2024-07-03 14:26:36,596 - root - INFO - Batch 38: 68.75% of accuracy; Mean pred prob: 0.6875460147857666
+2024-07-03 14:26:36,605 - root - INFO - Batch 39: 60.9375% of accuracy; Mean pred prob: 0.6485750079154968
+2024-07-03 14:26:36,613 - root - INFO - Batch 40: 65.625% of accuracy; Mean pred prob: 0.6354366540908813
+2024-07-03 14:26:36,623 - root - INFO - Batch 41: 62.5% of accuracy; Mean pred prob: 0.6249649524688721
+2024-07-03 14:26:36,631 - root - INFO - Batch 42: 67.1875% of accuracy; Mean pred prob: 0.6609311103820801
+2024-07-03 14:26:36,641 - root - INFO - Batch 43: 62.5% of accuracy; Mean pred prob: 0.6347362995147705
+2024-07-03 14:26:36,650 - root - INFO - Batch 44: 62.5% of accuracy; Mean pred prob: 0.6085966229438782
+2024-07-03 14:26:36,660 - root - INFO - Batch 45: 75.0% of accuracy; Mean pred prob: 0.6957472562789917
+2024-07-03 14:26:36,669 - root - INFO - Batch 46: 70.3125% of accuracy; Mean pred prob: 0.6571775078773499
+2024-07-03 14:26:36,677 - root - INFO - Batch 47: 73.4375% of accuracy; Mean pred prob: 0.6834384799003601
+2024-07-03 14:26:36,686 - root - INFO - Batch 48: 67.1875% of accuracy; Mean pred prob: 0.6636958718299866
+2024-07-03 14:26:36,695 - root - INFO - Batch 49: 64.0625% of accuracy; Mean pred prob: 0.6660465002059937
+2024-07-03 14:26:36,703 - root - INFO - Batch 50: 67.1875% of accuracy; Mean pred prob: 0.6719198226928711
+2024-07-03 14:26:36,712 - root - INFO - Batch 51: 64.0625% of accuracy; Mean pred prob: 0.6701314449310303
+2024-07-03 14:26:36,720 - root - INFO - Batch 52: 64.0625% of accuracy; Mean pred prob: 0.6520402431488037
+2024-07-03 14:26:36,729 - root - INFO - Batch 53: 67.1875% of accuracy; Mean pred prob: 0.6516290903091431
+2024-07-03 14:26:36,737 - root - INFO - Batch 54: 75.0% of accuracy; Mean pred prob: 0.6546714901924133
+2024-07-03 14:26:36,746 - root - INFO - Batch 55: 76.5625% of accuracy; Mean pred prob: 0.7049548029899597
+2024-07-03 14:26:36,754 - root - INFO - Batch 56: 60.9375% of accuracy; Mean pred prob: 0.6747992038726807
+2024-07-03 14:26:36,763 - root - INFO - Batch 57: 59.375% of accuracy; Mean pred prob: 0.6999094486236572
+2024-07-03 14:26:36,771 - root - INFO - Batch 58: 62.5% of accuracy; Mean pred prob: 0.6438162922859192
+2024-07-03 14:26:36,780 - root - INFO - Batch 59: 67.1875% of accuracy; Mean pred prob: 0.6478362083435059
+2024-07-03 14:26:36,788 - root - INFO - Batch 60: 59.375% of accuracy; Mean pred prob: 0.6854169964790344
+2024-07-03 14:26:36,797 - root - INFO - Batch 61: 65.625% of accuracy; Mean pred prob: 0.6691961288452148
+2024-07-03 14:26:36,805 - root - INFO - Batch 62: 71.875% of accuracy; Mean pred prob: 0.6758959293365479
+2024-07-03 14:26:36,814 - root - INFO - Batch 63: 70.3125% of accuracy; Mean pred prob: 0.7023744583129883
+2024-07-03 14:26:36,823 - root - INFO - Batch 64: 64.0625% of accuracy; Mean pred prob: 0.649048924446106
+2024-07-03 14:26:36,831 - root - INFO - Batch 65: 71.875% of accuracy; Mean pred prob: 0.6670777797698975
+2024-07-03 14:26:36,840 - root - INFO - Batch 66: 68.75% of accuracy; Mean pred prob: 0.7080062627792358
+2024-07-03 14:26:36,849 - root - INFO - Batch 67: 65.625% of accuracy; Mean pred prob: 0.6930480003356934
+2024-07-03 14:26:36,859 - root - INFO - Batch 68: 65.625% of accuracy; Mean pred prob: 0.6554580330848694
+2024-07-03 14:26:36,868 - root - INFO - Batch 69: 67.1875% of accuracy; Mean pred prob: 0.6699227094650269
+2024-07-03 14:26:36,877 - root - INFO - Batch 70: 76.5625% of accuracy; Mean pred prob: 0.6560617089271545
+2024-07-03 14:26:36,885 - root - INFO - Batch 71: 62.5% of accuracy; Mean pred prob: 0.6521787047386169
+2024-07-03 14:26:36,894 - root - INFO - Batch 72: 68.75% of accuracy; Mean pred prob: 0.7127551436424255
+2024-07-03 14:26:36,902 - root - INFO - Batch 73: 70.3125% of accuracy; Mean pred prob: 0.6656928062438965
+2024-07-03 14:26:36,911 - root - INFO - Batch 74: 64.0625% of accuracy; Mean pred prob: 0.6593730449676514
+2024-07-03 14:26:36,919 - root - INFO - Batch 75: 76.5625% of accuracy; Mean pred prob: 0.7051982879638672
+2024-07-03 14:26:36,928 - root - INFO - Batch 76: 71.875% of accuracy; Mean pred prob: 0.6810189485549927
+2024-07-03 14:26:36,936 - root - INFO - Batch 77: 67.1875% of accuracy; Mean pred prob: 0.6345228552818298
+2024-07-03 14:26:36,945 - root - INFO - Batch 78: 68.75% of accuracy; Mean pred prob: 0.6950463056564331
+2024-07-03 14:26:36,953 - root - INFO - Batch 79: 65.625% of accuracy; Mean pred prob: 0.6363622546195984
+2024-07-03 14:26:36,962 - root - INFO - Batch 80: 68.75% of accuracy; Mean pred prob: 0.6610065698623657
+2024-07-03 14:26:36,970 - root - INFO - Batch 81: 62.5% of accuracy; Mean pred prob: 0.6016055345535278
+2024-07-03 14:26:36,979 - root - INFO - Batch 82: 70.3125% of accuracy; Mean pred prob: 0.676777184009552
+2024-07-03 14:26:36,987 - root - INFO - Batch 83: 56.25% of accuracy; Mean pred prob: 0.6184051036834717
+2024-07-03 14:26:36,996 - root - INFO - Batch 84: 65.625% of accuracy; Mean pred prob: 0.6929774284362793
+2024-07-03 14:26:37,004 - root - INFO - Batch 85: 70.3125% of accuracy; Mean pred prob: 0.6565799713134766
+2024-07-03 14:26:37,013 - root - INFO - Batch 86: 64.0625% of accuracy; Mean pred prob: 0.6384417414665222
+2024-07-03 14:26:37,021 - root - INFO - Batch 87: 70.3125% of accuracy; Mean pred prob: 0.6776137351989746
+2024-07-03 14:26:37,030 - root - INFO - Batch 88: 70.3125% of accuracy; Mean pred prob: 0.6822555065155029
+2024-07-03 14:26:37,038 - root - INFO - Batch 89: 64.0625% of accuracy; Mean pred prob: 0.6399713754653931
+2024-07-03 14:26:37,047 - root - INFO - Batch 90: 70.3125% of accuracy; Mean pred prob: 0.667222797870636
+2024-07-03 14:26:37,055 - root - INFO - Batch 91: 59.375% of accuracy; Mean pred prob: 0.6371222734451294
+2024-07-03 14:26:37,064 - root - INFO - Batch 92: 68.75% of accuracy; Mean pred prob: 0.6643908023834229
+2024-07-03 14:26:37,072 - root - INFO - Batch 93: 70.3125% of accuracy; Mean pred prob: 0.6605978608131409
+2024-07-03 14:26:37,081 - root - INFO - Batch 94: 67.1875% of accuracy; Mean pred prob: 0.6470644474029541
+2024-07-03 14:26:37,089 - root - INFO - Batch 95: 75.0% of accuracy; Mean pred prob: 0.6435823440551758
+2024-07-03 14:26:37,098 - root - INFO - Batch 96: 59.375% of accuracy; Mean pred prob: 0.6512633562088013
+2024-07-03 14:26:37,107 - root - INFO - Batch 97: 73.4375% of accuracy; Mean pred prob: 0.6764380931854248
+2024-07-03 14:26:37,116 - root - INFO - Batch 98: 75.0% of accuracy; Mean pred prob: 0.6797579526901245
+2024-07-03 14:26:37,125 - root - INFO - Batch 99: 60.9375% of accuracy; Mean pred prob: 0.6532387733459473
+2024-07-03 14:26:37,134 - root - INFO - Batch 100: 70.3125% of accuracy; Mean pred prob: 0.6738455295562744
+2024-07-03 14:26:37,143 - root - INFO - Batch 101: 65.625% of accuracy; Mean pred prob: 0.6634104251861572
+2024-07-03 14:26:37,151 - root - INFO - Batch 102: 70.3125% of accuracy; Mean pred prob: 0.6712108850479126
+2024-07-03 14:26:37,160 - root - INFO - Batch 103: 76.5625% of accuracy; Mean pred prob: 0.6425286531448364
+2024-07-03 14:26:37,169 - root - INFO - Batch 104: 64.0625% of accuracy; Mean pred prob: 0.6653895974159241
+2024-07-03 14:26:37,177 - root - INFO - Batch 105: 57.8125% of accuracy; Mean pred prob: 0.6268829107284546
+2024-07-03 14:26:37,186 - root - INFO - Batch 106: 78.125% of accuracy; Mean pred prob: 0.6955280900001526
+2024-07-03 14:26:37,194 - root - INFO - Batch 107: 67.1875% of accuracy; Mean pred prob: 0.6364578604698181
+2024-07-03 14:26:37,203 - root - INFO - Batch 108: 67.1875% of accuracy; Mean pred prob: 0.6410857439041138
+2024-07-03 14:26:37,211 - root - INFO - Batch 109: 60.9375% of accuracy; Mean pred prob: 0.6573053598403931
+2024-07-03 14:26:37,220 - root - INFO - Batch 110: 68.75% of accuracy; Mean pred prob: 0.7121585011482239
+2024-07-03 14:26:37,228 - root - INFO - Batch 111: 67.1875% of accuracy; Mean pred prob: 0.6811885833740234
+2024-07-03 14:26:37,237 - root - INFO - Batch 112: 65.625% of accuracy; Mean pred prob: 0.6165332794189453
+2024-07-03 14:26:37,245 - root - INFO - Batch 113: 75.0% of accuracy; Mean pred prob: 0.6635013818740845
+2024-07-03 14:26:37,254 - root - INFO - Batch 114: 79.6875% of accuracy; Mean pred prob: 0.6623626947402954
+2024-07-03 14:26:37,262 - root - INFO - Batch 115: 60.9375% of accuracy; Mean pred prob: 0.6205620169639587
+2024-07-03 14:26:37,271 - root - INFO - Batch 116: 70.3125% of accuracy; Mean pred prob: 0.7474582195281982
+2024-07-03 14:26:37,279 - root - INFO - Batch 117: 75.0% of accuracy; Mean pred prob: 0.6694504022598267
+2024-07-03 14:26:37,288 - root - INFO - Batch 118: 67.1875% of accuracy; Mean pred prob: 0.6686809062957764
+2024-07-03 14:26:37,296 - root - INFO - Batch 119: 64.0625% of accuracy; Mean pred prob: 0.7103158235549927
+2024-07-03 14:26:37,305 - root - INFO - Batch 120: 73.4375% of accuracy; Mean pred prob: 0.688592791557312
+2024-07-03 14:26:37,313 - root - INFO - Batch 121: 67.1875% of accuracy; Mean pred prob: 0.6949578523635864
+2024-07-03 14:26:37,322 - root - INFO - Batch 122: 70.3125% of accuracy; Mean pred prob: 0.6762570142745972
+2024-07-03 14:26:37,330 - root - INFO - Batch 123: 73.4375% of accuracy; Mean pred prob: 0.6300082206726074
+2024-07-03 14:26:37,339 - root - INFO - Batch 124: 70.3125% of accuracy; Mean pred prob: 0.6866744756698608
+2024-07-03 14:26:37,347 - root - INFO - Batch 125: 78.125% of accuracy; Mean pred prob: 0.6728043556213379
+2024-07-03 14:26:37,356 - root - INFO - Batch 126: 70.3125% of accuracy; Mean pred prob: 0.6722904443740845
+2024-07-03 14:26:37,365 - root - INFO - Batch 127: 71.875% of accuracy; Mean pred prob: 0.6437548398971558
+2024-07-03 14:26:37,375 - root - INFO - Batch 128: 64.0625% of accuracy; Mean pred prob: 0.6903760433197021
+2024-07-03 14:26:37,384 - root - INFO - Batch 129: 64.0625% of accuracy; Mean pred prob: 0.6188812255859375
+2024-07-03 14:26:37,393 - root - INFO - Batch 130: 62.5% of accuracy; Mean pred prob: 0.6667675971984863
+2024-07-03 14:26:37,401 - root - INFO - Batch 131: 70.3125% of accuracy; Mean pred prob: 0.6567046046257019
+2024-07-03 14:26:37,410 - root - INFO - Batch 132: 54.6875% of accuracy; Mean pred prob: 0.6535115838050842
+2024-07-03 14:26:37,418 - root - INFO - Batch 133: 65.625% of accuracy; Mean pred prob: 0.6585794687271118
+2024-07-03 14:26:37,427 - root - INFO - Batch 134: 56.25% of accuracy; Mean pred prob: 0.6399231553077698
+2024-07-03 14:26:37,436 - root - INFO - Batch 135: 70.3125% of accuracy; Mean pred prob: 0.6553173065185547
+2024-07-03 14:26:37,444 - root - INFO - Batch 136: 51.5625% of accuracy; Mean pred prob: 0.6034194827079773
+2024-07-03 14:26:37,453 - root - INFO - Batch 137: 60.9375% of accuracy; Mean pred prob: 0.681209921836853
+2024-07-03 14:26:37,461 - root - INFO - Batch 138: 82.8125% of accuracy; Mean pred prob: 0.6685811877250671
+2024-07-03 14:26:37,470 - root - INFO - Batch 139: 59.375% of accuracy; Mean pred prob: 0.6286448240280151
+2024-07-03 14:26:37,478 - root - INFO - Batch 140: 71.875% of accuracy; Mean pred prob: 0.6787152290344238
+2024-07-03 14:26:37,487 - root - INFO - Batch 141: 68.75% of accuracy; Mean pred prob: 0.620692253112793
+2024-07-03 14:26:37,495 - root - INFO - Batch 142: 71.875% of accuracy; Mean pred prob: 0.6562221050262451
+2024-07-03 14:26:37,504 - root - INFO - Batch 143: 75.0% of accuracy; Mean pred prob: 0.668960452079773
+2024-07-03 14:26:37,512 - root - INFO - Batch 144: 64.0625% of accuracy; Mean pred prob: 0.6851014494895935
+2024-07-03 14:26:37,521 - root - INFO - Batch 145: 62.5% of accuracy; Mean pred prob: 0.6456131339073181
+2024-07-03 14:26:37,529 - root - INFO - Batch 146: 67.1875% of accuracy; Mean pred prob: 0.6892465949058533
+2024-07-03 14:26:37,538 - root - INFO - Batch 147: 62.5% of accuracy; Mean pred prob: 0.6211588978767395
+2024-07-03 14:26:37,546 - root - INFO - Batch 148: 75.0% of accuracy; Mean pred prob: 0.6993117332458496
+2024-07-03 14:26:37,555 - root - INFO - Batch 149: 76.5625% of accuracy; Mean pred prob: 0.6686282157897949
+2024-07-03 14:26:37,563 - root - INFO - Batch 150: 65.625% of accuracy; Mean pred prob: 0.681645393371582
+2024-07-03 14:26:37,572 - root - INFO - Batch 151: 68.75% of accuracy; Mean pred prob: 0.6695840358734131
+2024-07-03 14:26:37,580 - root - INFO - Batch 152: 60.9375% of accuracy; Mean pred prob: 0.6125657558441162
+2024-07-03 14:26:37,589 - root - INFO - Batch 153: 64.0625% of accuracy; Mean pred prob: 0.6661306619644165
+2024-07-03 14:26:37,597 - root - INFO - Batch 154: 76.5625% of accuracy; Mean pred prob: 0.6630277633666992
+2024-07-03 14:26:37,606 - root - INFO - Batch 155: 64.0625% of accuracy; Mean pred prob: 0.6312692761421204
+2024-07-03 14:26:37,609 - root - INFO - Batch 156: 62.5% of accuracy; Mean pred prob: 0.6579538583755493
+2024-07-03 14:26:37,609 - root - INFO - Accuracy: 67.82444267515923
+2024-07-03 14:26:37,609 - root - INFO - Number of correctly predicted samples: 6785
+2024-07-03 14:26:37,638 - root - INFO -  -> Loading cifar10 test dataset
+2024-07-03 14:26:37,924 - root - INFO -  ------------------ Model type: CockyModel_resnet-resnet18 -----------------------------
+2024-07-03 14:26:37,925 - root - INFO - Model parameters: 
+2024-07-03 14:26:37,925 - root - INFO - lr: 0.001
+2024-07-03 14:26:37,925 - root - INFO - batch_size: 32
+2024-07-03 14:26:37,925 - root - INFO - epoch_freq: 40
+2024-07-03 14:26:37,925 - root - INFO - patience: 10
+2024-07-03 14:26:37,925 - root - INFO - min_delta: 0
+2024-07-03 14:26:37,925 - root - INFO - scheduler: False
+2024-07-03 14:26:37,925 - root - INFO - scheduler_step_size: None
+2024-07-03 14:26:37,925 - root - INFO - scheduler_gamma: None
+2024-07-03 14:26:37,925 - root - INFO - epochs: 200
+2024-07-03 14:26:37,925 - root - INFO - model_params: {'d_model': 512, 'n_classes': 10}
+2024-07-03 14:26:37,925 - root - INFO - encoder_params: {'d_model': 512}
+2024-07-03 14:26:37,925 - root - INFO - val_size: 0.2
+2024-07-03 14:26:37,925 - root - INFO - train_dataset: cifar10
+2024-07-03 14:26:37,930 - root - INFO - None
+2024-07-03 14:26:38,012 - root - INFO - Batch 0: 70.3125% of accuracy; Mean pred prob: 0.817647397518158
+2024-07-03 14:26:38,023 - root - INFO - Batch 1: 82.8125% of accuracy; Mean pred prob: 0.8718324303627014
+2024-07-03 14:26:38,034 - root - INFO - Batch 2: 79.6875% of accuracy; Mean pred prob: 0.8462963104248047
+2024-07-03 14:26:38,045 - root - INFO - Batch 3: 78.125% of accuracy; Mean pred prob: 0.8602344989776611
+2024-07-03 14:26:38,055 - root - INFO - Batch 4: 82.8125% of accuracy; Mean pred prob: 0.8315512537956238
+2024-07-03 14:26:38,067 - root - INFO - Batch 5: 81.25% of accuracy; Mean pred prob: 0.8562071323394775
+2024-07-03 14:26:38,078 - root - INFO - Batch 6: 78.125% of accuracy; Mean pred prob: 0.8133141994476318
+2024-07-03 14:26:38,088 - root - INFO - Batch 7: 82.8125% of accuracy; Mean pred prob: 0.8232706785202026
+2024-07-03 14:26:38,099 - root - INFO - Batch 8: 84.375% of accuracy; Mean pred prob: 0.8801007270812988
+2024-07-03 14:26:38,110 - root - INFO - Batch 9: 90.625% of accuracy; Mean pred prob: 0.8825746178627014
+2024-07-03 14:26:38,121 - root - INFO - Batch 10: 85.9375% of accuracy; Mean pred prob: 0.8380104303359985
+2024-07-03 14:26:38,131 - root - INFO - Batch 11: 76.5625% of accuracy; Mean pred prob: 0.8201099634170532
+2024-07-03 14:26:38,143 - root - INFO - Batch 12: 75.0% of accuracy; Mean pred prob: 0.8155979514122009
+2024-07-03 14:26:38,154 - root - INFO - Batch 13: 75.0% of accuracy; Mean pred prob: 0.8298529982566833
+2024-07-03 14:26:38,165 - root - INFO - Batch 14: 81.25% of accuracy; Mean pred prob: 0.8295477628707886
+2024-07-03 14:26:38,176 - root - INFO - Batch 15: 82.8125% of accuracy; Mean pred prob: 0.8793702125549316
+2024-07-03 14:26:38,187 - root - INFO - Batch 16: 81.25% of accuracy; Mean pred prob: 0.8586410284042358
+2024-07-03 14:26:38,198 - root - INFO - Batch 17: 75.0% of accuracy; Mean pred prob: 0.8426830768585205
+2024-07-03 14:26:38,209 - root - INFO - Batch 18: 82.8125% of accuracy; Mean pred prob: 0.8838260769844055
+2024-07-03 14:26:38,220 - root - INFO - Batch 19: 85.9375% of accuracy; Mean pred prob: 0.8593240976333618
+2024-07-03 14:26:38,230 - root - INFO - Batch 20: 78.125% of accuracy; Mean pred prob: 0.8451770544052124
+2024-07-03 14:26:38,241 - root - INFO - Batch 21: 84.375% of accuracy; Mean pred prob: 0.8268231749534607
+2024-07-03 14:26:38,252 - root - INFO - Batch 22: 84.375% of accuracy; Mean pred prob: 0.8314937949180603
+2024-07-03 14:26:38,263 - root - INFO - Batch 23: 73.4375% of accuracy; Mean pred prob: 0.8212605714797974
+2024-07-03 14:26:38,273 - root - INFO - Batch 24: 79.6875% of accuracy; Mean pred prob: 0.8047890663146973
+2024-07-03 14:26:38,285 - root - INFO - Batch 25: 84.375% of accuracy; Mean pred prob: 0.8561350703239441
+2024-07-03 14:26:38,295 - root - INFO - Batch 26: 75.0% of accuracy; Mean pred prob: 0.8378525972366333
+2024-07-03 14:26:38,306 - root - INFO - Batch 27: 71.875% of accuracy; Mean pred prob: 0.8154968023300171
+2024-07-03 14:26:38,317 - root - INFO - Batch 28: 85.9375% of accuracy; Mean pred prob: 0.8506729006767273
+2024-07-03 14:26:38,328 - root - INFO - Batch 29: 81.25% of accuracy; Mean pred prob: 0.8188217878341675
+2024-07-03 14:26:38,338 - root - INFO - Batch 30: 67.1875% of accuracy; Mean pred prob: 0.801788866519928
+2024-07-03 14:26:38,350 - root - INFO - Batch 31: 71.875% of accuracy; Mean pred prob: 0.8352029323577881
+2024-07-03 14:26:38,360 - root - INFO - Batch 32: 85.9375% of accuracy; Mean pred prob: 0.8730150461196899
+2024-07-03 14:26:38,371 - root - INFO - Batch 33: 81.25% of accuracy; Mean pred prob: 0.8542343974113464
+2024-07-03 14:26:38,381 - root - INFO - Batch 34: 82.8125% of accuracy; Mean pred prob: 0.886783242225647
+2024-07-03 14:26:38,392 - root - INFO - Batch 35: 75.0% of accuracy; Mean pred prob: 0.8238165974617004
+2024-07-03 14:26:38,403 - root - INFO - Batch 36: 76.5625% of accuracy; Mean pred prob: 0.8415294289588928
+2024-07-03 14:26:38,414 - root - INFO - Batch 37: 76.5625% of accuracy; Mean pred prob: 0.8401644229888916
+2024-07-03 14:26:38,425 - root - INFO - Batch 38: 82.8125% of accuracy; Mean pred prob: 0.8693737983703613
+2024-07-03 14:26:38,436 - root - INFO - Batch 39: 62.5% of accuracy; Mean pred prob: 0.817153811454773
+2024-07-03 14:26:38,446 - root - INFO - Batch 40: 79.6875% of accuracy; Mean pred prob: 0.8111563920974731
+2024-07-03 14:26:38,456 - root - INFO - Batch 41: 78.125% of accuracy; Mean pred prob: 0.8277368545532227
+2024-07-03 14:26:38,468 - root - INFO - Batch 42: 85.9375% of accuracy; Mean pred prob: 0.8336868286132812
+2024-07-03 14:26:38,479 - root - INFO - Batch 43: 76.5625% of accuracy; Mean pred prob: 0.8730103373527527
+2024-07-03 14:26:38,489 - root - INFO - Batch 44: 81.25% of accuracy; Mean pred prob: 0.8042321801185608
+2024-07-03 14:26:38,501 - root - INFO - Batch 45: 82.8125% of accuracy; Mean pred prob: 0.8810902833938599
+2024-07-03 14:26:38,511 - root - INFO - Batch 46: 75.0% of accuracy; Mean pred prob: 0.8625933527946472
+2024-07-03 14:26:38,522 - root - INFO - Batch 47: 81.25% of accuracy; Mean pred prob: 0.8542706966400146
+2024-07-03 14:26:38,533 - root - INFO - Batch 48: 79.6875% of accuracy; Mean pred prob: 0.8411164283752441
+2024-07-03 14:26:38,544 - root - INFO - Batch 49: 82.8125% of accuracy; Mean pred prob: 0.846022367477417
+2024-07-03 14:26:38,554 - root - INFO - Batch 50: 73.4375% of accuracy; Mean pred prob: 0.8062268495559692
+2024-07-03 14:26:38,565 - root - INFO - Batch 51: 87.5% of accuracy; Mean pred prob: 0.8331081867218018
+2024-07-03 14:26:38,577 - root - INFO - Batch 52: 76.5625% of accuracy; Mean pred prob: 0.8330005407333374
+2024-07-03 14:26:38,592 - root - INFO - Batch 53: 75.0% of accuracy; Mean pred prob: 0.8173037171363831
+2024-07-03 14:26:38,605 - root - INFO - Batch 54: 78.125% of accuracy; Mean pred prob: 0.8344812393188477
+2024-07-03 14:26:38,617 - root - INFO - Batch 55: 82.8125% of accuracy; Mean pred prob: 0.846396803855896
+2024-07-03 14:26:38,628 - root - INFO - Batch 56: 79.6875% of accuracy; Mean pred prob: 0.8132622838020325
+2024-07-03 14:26:38,638 - root - INFO - Batch 57: 85.9375% of accuracy; Mean pred prob: 0.8481419086456299
+2024-07-03 14:26:38,650 - root - INFO - Batch 58: 82.8125% of accuracy; Mean pred prob: 0.8335589170455933
+2024-07-03 14:26:38,661 - root - INFO - Batch 59: 79.6875% of accuracy; Mean pred prob: 0.8125576972961426
+2024-07-03 14:26:38,671 - root - INFO - Batch 60: 84.375% of accuracy; Mean pred prob: 0.8587689399719238
+2024-07-03 14:26:38,681 - root - INFO - Batch 61: 82.8125% of accuracy; Mean pred prob: 0.8493326306343079
+2024-07-03 14:26:38,692 - root - INFO - Batch 62: 79.6875% of accuracy; Mean pred prob: 0.8413521647453308
+2024-07-03 14:26:38,703 - root - INFO - Batch 63: 82.8125% of accuracy; Mean pred prob: 0.875842809677124
+2024-07-03 14:26:38,714 - root - INFO - Batch 64: 82.8125% of accuracy; Mean pred prob: 0.8250724077224731
+2024-07-03 14:26:38,725 - root - INFO - Batch 65: 84.375% of accuracy; Mean pred prob: 0.8641128540039062
+2024-07-03 14:26:38,736 - root - INFO - Batch 66: 89.0625% of accuracy; Mean pred prob: 0.8875719308853149
+2024-07-03 14:26:38,746 - root - INFO - Batch 67: 79.6875% of accuracy; Mean pred prob: 0.8331178426742554
+2024-07-03 14:26:38,756 - root - INFO - Batch 68: 89.0625% of accuracy; Mean pred prob: 0.8590292930603027
+2024-07-03 14:26:38,768 - root - INFO - Batch 69: 82.8125% of accuracy; Mean pred prob: 0.8793579339981079
+2024-07-03 14:26:38,778 - root - INFO - Batch 70: 85.9375% of accuracy; Mean pred prob: 0.8523167967796326
+2024-07-03 14:26:38,788 - root - INFO - Batch 71: 75.0% of accuracy; Mean pred prob: 0.8372044563293457
+2024-07-03 14:26:38,800 - root - INFO - Batch 72: 78.125% of accuracy; Mean pred prob: 0.8206037282943726
+2024-07-03 14:26:38,810 - root - INFO - Batch 73: 82.8125% of accuracy; Mean pred prob: 0.8455392122268677
+2024-07-03 14:26:38,821 - root - INFO - Batch 74: 79.6875% of accuracy; Mean pred prob: 0.8213398456573486
+2024-07-03 14:26:38,831 - root - INFO - Batch 75: 84.375% of accuracy; Mean pred prob: 0.8466610312461853
+2024-07-03 14:26:38,842 - root - INFO - Batch 76: 76.5625% of accuracy; Mean pred prob: 0.8382871150970459
+2024-07-03 14:26:38,853 - root - INFO - Batch 77: 76.5625% of accuracy; Mean pred prob: 0.8081810474395752
+2024-07-03 14:26:38,863 - root - INFO - Batch 78: 81.25% of accuracy; Mean pred prob: 0.8569793701171875
+2024-07-03 14:26:38,874 - root - INFO - Batch 79: 81.25% of accuracy; Mean pred prob: 0.8173330426216125
+2024-07-03 14:26:38,885 - root - INFO - Batch 80: 81.25% of accuracy; Mean pred prob: 0.822628378868103
+2024-07-03 14:26:38,896 - root - INFO - Batch 81: 75.0% of accuracy; Mean pred prob: 0.813105583190918
+2024-07-03 14:26:38,906 - root - INFO - Batch 82: 79.6875% of accuracy; Mean pred prob: 0.8166826963424683
+2024-07-03 14:26:38,918 - root - INFO - Batch 83: 78.125% of accuracy; Mean pred prob: 0.8413817882537842
+2024-07-03 14:26:38,928 - root - INFO - Batch 84: 73.4375% of accuracy; Mean pred prob: 0.849551796913147
+2024-07-03 14:26:38,939 - root - INFO - Batch 85: 85.9375% of accuracy; Mean pred prob: 0.846359133720398
+2024-07-03 14:26:38,950 - root - INFO - Batch 86: 82.8125% of accuracy; Mean pred prob: 0.8488103151321411
+2024-07-03 14:26:38,961 - root - INFO - Batch 87: 84.375% of accuracy; Mean pred prob: 0.8407500982284546
+2024-07-03 14:26:38,971 - root - INFO - Batch 88: 82.8125% of accuracy; Mean pred prob: 0.8534777164459229
+2024-07-03 14:26:38,981 - root - INFO - Batch 89: 84.375% of accuracy; Mean pred prob: 0.844485342502594
+2024-07-03 14:26:38,992 - root - INFO - Batch 90: 82.8125% of accuracy; Mean pred prob: 0.8514924645423889
+2024-07-03 14:26:39,003 - root - INFO - Batch 91: 62.5% of accuracy; Mean pred prob: 0.7778401374816895
+2024-07-03 14:26:39,014 - root - INFO - Batch 92: 68.75% of accuracy; Mean pred prob: 0.8200993537902832
+2024-07-03 14:26:39,025 - root - INFO - Batch 93: 84.375% of accuracy; Mean pred prob: 0.865592360496521
+2024-07-03 14:26:39,036 - root - INFO - Batch 94: 78.125% of accuracy; Mean pred prob: 0.8131533265113831
+2024-07-03 14:26:39,046 - root - INFO - Batch 95: 79.6875% of accuracy; Mean pred prob: 0.7934858798980713
+2024-07-03 14:26:39,057 - root - INFO - Batch 96: 78.125% of accuracy; Mean pred prob: 0.8230552673339844
+2024-07-03 14:26:39,068 - root - INFO - Batch 97: 81.25% of accuracy; Mean pred prob: 0.8202744722366333
+2024-07-03 14:26:39,079 - root - INFO - Batch 98: 87.5% of accuracy; Mean pred prob: 0.8937138915061951
+2024-07-03 14:26:39,089 - root - INFO - Batch 99: 78.125% of accuracy; Mean pred prob: 0.8283174633979797
+2024-07-03 14:26:39,100 - root - INFO - Batch 100: 76.5625% of accuracy; Mean pred prob: 0.8716334104537964
+2024-07-03 14:26:39,111 - root - INFO - Batch 101: 73.4375% of accuracy; Mean pred prob: 0.8371725082397461
+2024-07-03 14:26:39,121 - root - INFO - Batch 102: 76.5625% of accuracy; Mean pred prob: 0.8284558057785034
+2024-07-03 14:26:39,132 - root - INFO - Batch 103: 76.5625% of accuracy; Mean pred prob: 0.8279209136962891
+2024-07-03 14:26:39,143 - root - INFO - Batch 104: 79.6875% of accuracy; Mean pred prob: 0.8326561450958252
+2024-07-03 14:26:39,154 - root - INFO - Batch 105: 79.6875% of accuracy; Mean pred prob: 0.841221034526825
+2024-07-03 14:26:39,164 - root - INFO - Batch 106: 84.375% of accuracy; Mean pred prob: 0.8417983651161194
+2024-07-03 14:26:39,175 - root - INFO - Batch 107: 75.0% of accuracy; Mean pred prob: 0.8156664967536926
+2024-07-03 14:26:39,186 - root - INFO - Batch 108: 78.125% of accuracy; Mean pred prob: 0.8127524256706238
+2024-07-03 14:26:39,196 - root - INFO - Batch 109: 73.4375% of accuracy; Mean pred prob: 0.8479812145233154
+2024-07-03 14:26:39,207 - root - INFO - Batch 110: 87.5% of accuracy; Mean pred prob: 0.8708333969116211
+2024-07-03 14:26:39,219 - root - INFO - Batch 111: 75.0% of accuracy; Mean pred prob: 0.8051823377609253
+2024-07-03 14:26:39,229 - root - INFO - Batch 112: 76.5625% of accuracy; Mean pred prob: 0.8291056752204895
+2024-07-03 14:26:39,239 - root - INFO - Batch 113: 87.5% of accuracy; Mean pred prob: 0.8670065402984619
+2024-07-03 14:26:39,251 - root - INFO - Batch 114: 81.25% of accuracy; Mean pred prob: 0.8627353310585022
+2024-07-03 14:26:39,261 - root - INFO - Batch 115: 65.625% of accuracy; Mean pred prob: 0.804497241973877
+2024-07-03 14:26:39,272 - root - INFO - Batch 116: 81.25% of accuracy; Mean pred prob: 0.8609804511070251
+2024-07-03 14:26:39,283 - root - INFO - Batch 117: 78.125% of accuracy; Mean pred prob: 0.8564298748970032
+2024-07-03 14:26:39,294 - root - INFO - Batch 118: 81.25% of accuracy; Mean pred prob: 0.839553952217102
+2024-07-03 14:26:39,304 - root - INFO - Batch 119: 78.125% of accuracy; Mean pred prob: 0.8488507270812988
+2024-07-03 14:26:39,315 - root - INFO - Batch 120: 90.625% of accuracy; Mean pred prob: 0.8820737600326538
+2024-07-03 14:26:39,326 - root - INFO - Batch 121: 75.0% of accuracy; Mean pred prob: 0.8266209363937378
+2024-07-03 14:26:39,337 - root - INFO - Batch 122: 76.5625% of accuracy; Mean pred prob: 0.857191801071167
+2024-07-03 14:26:39,347 - root - INFO - Batch 123: 71.875% of accuracy; Mean pred prob: 0.8127902746200562
+2024-07-03 14:26:39,358 - root - INFO - Batch 124: 82.8125% of accuracy; Mean pred prob: 0.8454737067222595
+2024-07-03 14:26:39,369 - root - INFO - Batch 125: 76.5625% of accuracy; Mean pred prob: 0.8451787233352661
+2024-07-03 14:26:39,379 - root - INFO - Batch 126: 82.8125% of accuracy; Mean pred prob: 0.8207522630691528
+2024-07-03 14:26:39,390 - root - INFO - Batch 127: 85.9375% of accuracy; Mean pred prob: 0.8673002123832703
+2024-07-03 14:26:39,402 - root - INFO - Batch 128: 85.9375% of accuracy; Mean pred prob: 0.8661149740219116
+2024-07-03 14:26:39,412 - root - INFO - Batch 129: 76.5625% of accuracy; Mean pred prob: 0.77354896068573
+2024-07-03 14:26:39,422 - root - INFO - Batch 130: 75.0% of accuracy; Mean pred prob: 0.8136508464813232
+2024-07-03 14:26:39,434 - root - INFO - Batch 131: 73.4375% of accuracy; Mean pred prob: 0.8257918357849121
+2024-07-03 14:26:39,444 - root - INFO - Batch 132: 60.9375% of accuracy; Mean pred prob: 0.8319811820983887
+2024-07-03 14:26:39,455 - root - INFO - Batch 133: 73.4375% of accuracy; Mean pred prob: 0.8020725846290588
+2024-07-03 14:26:39,466 - root - INFO - Batch 134: 81.25% of accuracy; Mean pred prob: 0.855327844619751
+2024-07-03 14:26:39,477 - root - INFO - Batch 135: 81.25% of accuracy; Mean pred prob: 0.8144457340240479
+2024-07-03 14:26:39,487 - root - INFO - Batch 136: 76.5625% of accuracy; Mean pred prob: 0.8758720755577087
+2024-07-03 14:26:39,498 - root - INFO - Batch 137: 85.9375% of accuracy; Mean pred prob: 0.834692120552063
+2024-07-03 14:26:39,508 - root - INFO - Batch 138: 82.8125% of accuracy; Mean pred prob: 0.8418837189674377
+2024-07-03 14:26:39,520 - root - INFO - Batch 139: 76.5625% of accuracy; Mean pred prob: 0.8282716870307922
+2024-07-03 14:26:39,530 - root - INFO - Batch 140: 82.8125% of accuracy; Mean pred prob: 0.8410131931304932
+2024-07-03 14:26:39,541 - root - INFO - Batch 141: 79.6875% of accuracy; Mean pred prob: 0.8401439785957336
+2024-07-03 14:26:39,552 - root - INFO - Batch 142: 82.8125% of accuracy; Mean pred prob: 0.8258212208747864
+2024-07-03 14:26:39,562 - root - INFO - Batch 143: 90.625% of accuracy; Mean pred prob: 0.9085749983787537
+2024-07-03 14:26:39,572 - root - INFO - Batch 144: 75.0% of accuracy; Mean pred prob: 0.8212425708770752
+2024-07-03 14:26:39,584 - root - INFO - Batch 145: 82.8125% of accuracy; Mean pred prob: 0.8798093795776367
+2024-07-03 14:26:39,595 - root - INFO - Batch 146: 82.8125% of accuracy; Mean pred prob: 0.8741729855537415
+2024-07-03 14:26:39,605 - root - INFO - Batch 147: 78.125% of accuracy; Mean pred prob: 0.7628543376922607
+2024-07-03 14:26:39,616 - root - INFO - Batch 148: 76.5625% of accuracy; Mean pred prob: 0.8307390809059143
+2024-07-03 14:26:39,627 - root - INFO - Batch 149: 87.5% of accuracy; Mean pred prob: 0.8617308139801025
+2024-07-03 14:26:39,637 - root - INFO - Batch 150: 87.5% of accuracy; Mean pred prob: 0.8411833643913269
+2024-07-03 14:26:39,648 - root - INFO - Batch 151: 79.6875% of accuracy; Mean pred prob: 0.8383411765098572
+2024-07-03 14:26:39,659 - root - INFO - Batch 152: 65.625% of accuracy; Mean pred prob: 0.7689847946166992
+2024-07-03 14:26:39,670 - root - INFO - Batch 153: 73.4375% of accuracy; Mean pred prob: 0.8611366748809814
+2024-07-03 14:26:39,680 - root - INFO - Batch 154: 76.5625% of accuracy; Mean pred prob: 0.8499960899353027
+2024-07-03 14:26:39,691 - root - INFO - Batch 155: 81.25% of accuracy; Mean pred prob: 0.8637855052947998
+2024-07-03 14:26:39,715 - root - INFO - Batch 156: 81.25% of accuracy; Mean pred prob: 0.8717130422592163
+2024-07-03 14:26:39,715 - root - INFO - Accuracy: 79.66759554140127
+2024-07-03 14:26:39,715 - root - INFO - Number of correctly predicted samples: 7966
+2024-07-03 14:26:39,745 - root - INFO -  -> Loading cifar10 test dataset
+2024-07-03 14:26:40,031 - root - INFO -  ------------------ Model type: HumbleModel_resnet-resnet18 -----------------------------
+2024-07-03 14:26:40,031 - root - INFO - Model parameters: 
+2024-07-03 14:26:40,031 - root - INFO - lr: 0.001
+2024-07-03 14:26:40,031 - root - INFO - batch_size: 32
+2024-07-03 14:26:40,031 - root - INFO - epoch_freq: 40
+2024-07-03 14:26:40,031 - root - INFO - patience: 10
+2024-07-03 14:26:40,031 - root - INFO - min_delta: 0
+2024-07-03 14:26:40,032 - root - INFO - scheduler: False
+2024-07-03 14:26:40,032 - root - INFO - scheduler_step_size: None
+2024-07-03 14:26:40,032 - root - INFO - scheduler_gamma: None
+2024-07-03 14:26:40,032 - root - INFO - epochs: 200
+2024-07-03 14:26:40,032 - root - INFO - model_params: {'d_model': 512, 'n_classes': 10, 'large_logits_penal': 0.3333333333333333, 'actfun_a': 5, 'actfun_b': 1}
+2024-07-03 14:26:40,032 - root - INFO - encoder_params: {'d_model': 512}
+2024-07-03 14:26:40,032 - root - INFO - val_size: 0.2
+2024-07-03 14:26:40,032 - root - INFO - train_dataset: cifar10
+2024-07-03 14:26:40,038 - root - INFO - None
+2024-07-03 14:26:40,085 - root - INFO - Batch 0: 84.375% of accuracy; Mean pred prob: 0.9270864725112915
+2024-07-03 14:26:40,096 - root - INFO - Batch 1: 89.0625% of accuracy; Mean pred prob: 0.9293666481971741
+2024-07-03 14:26:40,106 - root - INFO - Batch 2: 85.9375% of accuracy; Mean pred prob: 0.924593448638916
+2024-07-03 14:26:40,117 - root - INFO - Batch 3: 71.875% of accuracy; Mean pred prob: 0.8784420490264893
+2024-07-03 14:26:40,129 - root - INFO - Batch 4: 85.9375% of accuracy; Mean pred prob: 0.9296178221702576
+2024-07-03 14:26:40,139 - root - INFO - Batch 5: 82.8125% of accuracy; Mean pred prob: 0.9288861751556396
+2024-07-03 14:26:40,151 - root - INFO - Batch 6: 79.6875% of accuracy; Mean pred prob: 0.9012196063995361
+2024-07-03 14:26:40,162 - root - INFO - Batch 7: 84.375% of accuracy; Mean pred prob: 0.9163480997085571
+2024-07-03 14:26:40,172 - root - INFO - Batch 8: 90.625% of accuracy; Mean pred prob: 0.9311890006065369
+2024-07-03 14:26:40,184 - root - INFO - Batch 9: 85.9375% of accuracy; Mean pred prob: 0.9117593765258789
+2024-07-03 14:26:40,196 - root - INFO - Batch 10: 84.375% of accuracy; Mean pred prob: 0.9199643135070801
+2024-07-03 14:26:40,207 - root - INFO - Batch 11: 81.25% of accuracy; Mean pred prob: 0.9132989048957825
+2024-07-03 14:26:40,218 - root - INFO - Batch 12: 78.125% of accuracy; Mean pred prob: 0.9038573503494263
+2024-07-03 14:26:40,229 - root - INFO - Batch 13: 82.8125% of accuracy; Mean pred prob: 0.9016693830490112
+2024-07-03 14:26:40,239 - root - INFO - Batch 14: 87.5% of accuracy; Mean pred prob: 0.9263068437576294
+2024-07-03 14:26:40,251 - root - INFO - Batch 15: 92.1875% of accuracy; Mean pred prob: 0.9408271312713623
+2024-07-03 14:26:40,261 - root - INFO - Batch 16: 82.8125% of accuracy; Mean pred prob: 0.9106827974319458
+2024-07-03 14:26:40,271 - root - INFO - Batch 17: 85.9375% of accuracy; Mean pred prob: 0.9153828620910645
+2024-07-03 14:26:40,283 - root - INFO - Batch 18: 81.25% of accuracy; Mean pred prob: 0.913922905921936
+2024-07-03 14:26:40,293 - root - INFO - Batch 19: 76.5625% of accuracy; Mean pred prob: 0.9182165861129761
+2024-07-03 14:26:40,304 - root - INFO - Batch 20: 87.5% of accuracy; Mean pred prob: 0.9208368062973022
+2024-07-03 14:26:40,314 - root - INFO - Batch 21: 85.9375% of accuracy; Mean pred prob: 0.9269927740097046
+2024-07-03 14:26:40,325 - root - INFO - Batch 22: 84.375% of accuracy; Mean pred prob: 0.9200712442398071
+2024-07-03 14:26:40,336 - root - INFO - Batch 23: 79.6875% of accuracy; Mean pred prob: 0.9171308279037476
+2024-07-03 14:26:40,346 - root - INFO - Batch 24: 78.125% of accuracy; Mean pred prob: 0.8843096494674683
+2024-07-03 14:26:40,357 - root - INFO - Batch 25: 89.0625% of accuracy; Mean pred prob: 0.9240335822105408
+2024-07-03 14:26:40,368 - root - INFO - Batch 26: 84.375% of accuracy; Mean pred prob: 0.9065988063812256
+2024-07-03 14:26:40,379 - root - INFO - Batch 27: 76.5625% of accuracy; Mean pred prob: 0.9254862070083618
+2024-07-03 14:26:40,389 - root - INFO - Batch 28: 87.5% of accuracy; Mean pred prob: 0.8857288360595703
+2024-07-03 14:26:40,400 - root - INFO - Batch 29: 78.125% of accuracy; Mean pred prob: 0.9094498157501221
+2024-07-03 14:26:40,411 - root - INFO - Batch 30: 73.4375% of accuracy; Mean pred prob: 0.9102778434753418
+2024-07-03 14:26:40,421 - root - INFO - Batch 31: 79.6875% of accuracy; Mean pred prob: 0.8908538818359375
+2024-07-03 14:26:40,431 - root - INFO - Batch 32: 81.25% of accuracy; Mean pred prob: 0.923736572265625
+2024-07-03 14:26:40,442 - root - INFO - Batch 33: 75.0% of accuracy; Mean pred prob: 0.9107092618942261
+2024-07-03 14:26:40,453 - root - INFO - Batch 34: 81.25% of accuracy; Mean pred prob: 0.9169316291809082
+2024-07-03 14:26:40,464 - root - INFO - Batch 35: 78.125% of accuracy; Mean pred prob: 0.9056307673454285
+2024-07-03 14:26:40,474 - root - INFO - Batch 36: 78.125% of accuracy; Mean pred prob: 0.9242047667503357
+2024-07-03 14:26:40,485 - root - INFO - Batch 37: 82.8125% of accuracy; Mean pred prob: 0.911080002784729
+2024-07-03 14:26:40,495 - root - INFO - Batch 38: 82.8125% of accuracy; Mean pred prob: 0.9113389253616333
+2024-07-03 14:26:40,506 - root - INFO - Batch 39: 65.625% of accuracy; Mean pred prob: 0.8866799473762512
+2024-07-03 14:26:40,517 - root - INFO - Batch 40: 81.25% of accuracy; Mean pred prob: 0.9034584760665894
+2024-07-03 14:26:40,528 - root - INFO - Batch 41: 68.75% of accuracy; Mean pred prob: 0.9031109809875488
+2024-07-03 14:26:40,538 - root - INFO - Batch 42: 82.8125% of accuracy; Mean pred prob: 0.9283576011657715
+2024-07-03 14:26:40,549 - root - INFO - Batch 43: 75.0% of accuracy; Mean pred prob: 0.8973417282104492
+2024-07-03 14:26:40,560 - root - INFO - Batch 44: 78.125% of accuracy; Mean pred prob: 0.8979063034057617
+2024-07-03 14:26:40,571 - root - INFO - Batch 45: 87.5% of accuracy; Mean pred prob: 0.9264682531356812
+2024-07-03 14:26:40,581 - root - INFO - Batch 46: 73.4375% of accuracy; Mean pred prob: 0.8917665481567383
+2024-07-03 14:26:40,592 - root - INFO - Batch 47: 79.6875% of accuracy; Mean pred prob: 0.927230954170227
+2024-07-03 14:26:40,603 - root - INFO - Batch 48: 82.8125% of accuracy; Mean pred prob: 0.9143083095550537
+2024-07-03 14:26:40,613 - root - INFO - Batch 49: 78.125% of accuracy; Mean pred prob: 0.9231115579605103
+2024-07-03 14:26:40,624 - root - INFO - Batch 50: 82.8125% of accuracy; Mean pred prob: 0.917792558670044
+2024-07-03 14:26:40,635 - root - INFO - Batch 51: 79.6875% of accuracy; Mean pred prob: 0.9022896885871887
+2024-07-03 14:26:40,645 - root - INFO - Batch 52: 81.25% of accuracy; Mean pred prob: 0.9133203029632568
+2024-07-03 14:26:40,656 - root - INFO - Batch 53: 79.6875% of accuracy; Mean pred prob: 0.9177733659744263
+2024-07-03 14:26:40,667 - root - INFO - Batch 54: 76.5625% of accuracy; Mean pred prob: 0.9121525883674622
+2024-07-03 14:26:40,678 - root - INFO - Batch 55: 84.375% of accuracy; Mean pred prob: 0.9312795400619507
+2024-07-03 14:26:40,688 - root - INFO - Batch 56: 76.5625% of accuracy; Mean pred prob: 0.9261373281478882
+2024-07-03 14:26:40,699 - root - INFO - Batch 57: 71.875% of accuracy; Mean pred prob: 0.9041304588317871
+2024-07-03 14:26:40,710 - root - INFO - Batch 58: 84.375% of accuracy; Mean pred prob: 0.938460111618042
+2024-07-03 14:26:40,720 - root - INFO - Batch 59: 79.6875% of accuracy; Mean pred prob: 0.8980611562728882
+2024-07-03 14:26:40,731 - root - INFO - Batch 60: 87.5% of accuracy; Mean pred prob: 0.9342598915100098
+2024-07-03 14:26:40,741 - root - INFO - Batch 61: 82.8125% of accuracy; Mean pred prob: 0.9259079694747925
+2024-07-03 14:26:40,753 - root - INFO - Batch 62: 81.25% of accuracy; Mean pred prob: 0.9003868103027344
+2024-07-03 14:26:40,763 - root - INFO - Batch 63: 82.8125% of accuracy; Mean pred prob: 0.9003797173500061
+2024-07-03 14:26:40,773 - root - INFO - Batch 64: 81.25% of accuracy; Mean pred prob: 0.9009814262390137
+2024-07-03 14:26:40,785 - root - INFO - Batch 65: 87.5% of accuracy; Mean pred prob: 0.91559898853302
+2024-07-03 14:26:40,795 - root - INFO - Batch 66: 90.625% of accuracy; Mean pred prob: 0.9453986883163452
+2024-07-03 14:26:40,806 - root - INFO - Batch 67: 82.8125% of accuracy; Mean pred prob: 0.9011751413345337
+2024-07-03 14:26:40,817 - root - INFO - Batch 68: 84.375% of accuracy; Mean pred prob: 0.9152182340621948
+2024-07-03 14:26:40,827 - root - INFO - Batch 69: 79.6875% of accuracy; Mean pred prob: 0.917811930179596
+2024-07-03 14:26:40,838 - root - INFO - Batch 70: 82.8125% of accuracy; Mean pred prob: 0.9081460237503052
+2024-07-03 14:26:40,848 - root - INFO - Batch 71: 73.4375% of accuracy; Mean pred prob: 0.911543607711792
+2024-07-03 14:26:40,859 - root - INFO - Batch 72: 84.375% of accuracy; Mean pred prob: 0.9032361507415771
+2024-07-03 14:26:40,870 - root - INFO - Batch 73: 81.25% of accuracy; Mean pred prob: 0.907628059387207
+2024-07-03 14:26:40,881 - root - INFO - Batch 74: 79.6875% of accuracy; Mean pred prob: 0.9348502159118652
+2024-07-03 14:26:40,891 - root - INFO - Batch 75: 87.5% of accuracy; Mean pred prob: 0.9282506108283997
+2024-07-03 14:26:40,903 - root - INFO - Batch 76: 82.8125% of accuracy; Mean pred prob: 0.9350305795669556
+2024-07-03 14:26:40,913 - root - INFO - Batch 77: 76.5625% of accuracy; Mean pred prob: 0.9137959480285645
+2024-07-03 14:26:40,923 - root - INFO - Batch 78: 81.25% of accuracy; Mean pred prob: 0.9176709651947021
+2024-07-03 14:26:40,935 - root - INFO - Batch 79: 84.375% of accuracy; Mean pred prob: 0.9062063694000244
+2024-07-03 14:26:40,945 - root - INFO - Batch 80: 76.5625% of accuracy; Mean pred prob: 0.909306526184082
+2024-07-03 14:26:40,956 - root - INFO - Batch 81: 78.125% of accuracy; Mean pred prob: 0.8613975048065186
+2024-07-03 14:26:40,967 - root - INFO - Batch 82: 92.1875% of accuracy; Mean pred prob: 0.9196443557739258
+2024-07-03 14:26:40,978 - root - INFO - Batch 83: 84.375% of accuracy; Mean pred prob: 0.9188382029533386
+2024-07-03 14:26:40,988 - root - INFO - Batch 84: 75.0% of accuracy; Mean pred prob: 0.9213606119155884
+2024-07-03 14:26:40,999 - root - INFO - Batch 85: 78.125% of accuracy; Mean pred prob: 0.9109501838684082
+2024-07-03 14:26:41,010 - root - INFO - Batch 86: 79.6875% of accuracy; Mean pred prob: 0.9209718108177185
+2024-07-03 14:26:41,021 - root - INFO - Batch 87: 82.8125% of accuracy; Mean pred prob: 0.8883315324783325
+2024-07-03 14:26:41,031 - root - INFO - Batch 88: 89.0625% of accuracy; Mean pred prob: 0.900758683681488
+2024-07-03 14:26:41,042 - root - INFO - Batch 89: 84.375% of accuracy; Mean pred prob: 0.9239334464073181
+2024-07-03 14:26:41,053 - root - INFO - Batch 90: 84.375% of accuracy; Mean pred prob: 0.9029419422149658
+2024-07-03 14:26:41,063 - root - INFO - Batch 91: 73.4375% of accuracy; Mean pred prob: 0.8946689963340759
+2024-07-03 14:26:41,073 - root - INFO - Batch 92: 79.6875% of accuracy; Mean pred prob: 0.8989362716674805
+2024-07-03 14:26:41,085 - root - INFO - Batch 93: 89.0625% of accuracy; Mean pred prob: 0.9209259152412415
+2024-07-03 14:26:41,095 - root - INFO - Batch 94: 75.0% of accuracy; Mean pred prob: 0.916322648525238
+2024-07-03 14:26:41,106 - root - INFO - Batch 95: 89.0625% of accuracy; Mean pred prob: 0.9448554515838623
+2024-07-03 14:26:41,117 - root - INFO - Batch 96: 76.5625% of accuracy; Mean pred prob: 0.8930521011352539
+2024-07-03 14:26:41,128 - root - INFO - Batch 97: 78.125% of accuracy; Mean pred prob: 0.9168854355812073
+2024-07-03 14:26:41,139 - root - INFO - Batch 98: 90.625% of accuracy; Mean pred prob: 0.9187532663345337
+2024-07-03 14:26:41,151 - root - INFO - Batch 99: 89.0625% of accuracy; Mean pred prob: 0.9245995283126831
+2024-07-03 14:26:41,161 - root - INFO - Batch 100: 76.5625% of accuracy; Mean pred prob: 0.908537745475769
+2024-07-03 14:26:41,172 - root - INFO - Batch 101: 81.25% of accuracy; Mean pred prob: 0.8926100730895996
+2024-07-03 14:26:41,184 - root - INFO - Batch 102: 82.8125% of accuracy; Mean pred prob: 0.8964370489120483
+2024-07-03 14:26:41,194 - root - INFO - Batch 103: 82.8125% of accuracy; Mean pred prob: 0.9162909388542175
+2024-07-03 14:26:41,204 - root - INFO - Batch 104: 81.25% of accuracy; Mean pred prob: 0.9077134132385254
+2024-07-03 14:26:41,215 - root - INFO - Batch 105: 76.5625% of accuracy; Mean pred prob: 0.910118579864502
+2024-07-03 14:26:41,225 - root - INFO - Batch 106: 81.25% of accuracy; Mean pred prob: 0.9315450191497803
+2024-07-03 14:26:41,237 - root - INFO - Batch 107: 79.6875% of accuracy; Mean pred prob: 0.8876422643661499
+2024-07-03 14:26:41,247 - root - INFO - Batch 108: 81.25% of accuracy; Mean pred prob: 0.8954505920410156
+2024-07-03 14:26:41,258 - root - INFO - Batch 109: 73.4375% of accuracy; Mean pred prob: 0.8860434293746948
+2024-07-03 14:26:41,270 - root - INFO - Batch 110: 87.5% of accuracy; Mean pred prob: 0.9264968633651733
+2024-07-03 14:26:41,280 - root - INFO - Batch 111: 85.9375% of accuracy; Mean pred prob: 0.9208946228027344
+2024-07-03 14:26:41,290 - root - INFO - Batch 112: 82.8125% of accuracy; Mean pred prob: 0.9194858074188232
+2024-07-03 14:26:41,302 - root - INFO - Batch 113: 84.375% of accuracy; Mean pred prob: 0.9125685691833496
+2024-07-03 14:26:41,312 - root - INFO - Batch 114: 82.8125% of accuracy; Mean pred prob: 0.9381173849105835
+2024-07-03 14:26:41,322 - root - INFO - Batch 115: 82.8125% of accuracy; Mean pred prob: 0.9025490283966064
+2024-07-03 14:26:41,334 - root - INFO - Batch 116: 85.9375% of accuracy; Mean pred prob: 0.9209434986114502
+2024-07-03 14:26:41,344 - root - INFO - Batch 117: 84.375% of accuracy; Mean pred prob: 0.9223952293395996
+2024-07-03 14:26:41,355 - root - INFO - Batch 118: 84.375% of accuracy; Mean pred prob: 0.9109197854995728
+2024-07-03 14:26:41,366 - root - INFO - Batch 119: 78.125% of accuracy; Mean pred prob: 0.9243610501289368
+2024-07-03 14:26:41,377 - root - INFO - Batch 120: 90.625% of accuracy; Mean pred prob: 0.9302548766136169
+2024-07-03 14:26:41,388 - root - INFO - Batch 121: 75.0% of accuracy; Mean pred prob: 0.9354205131530762
+2024-07-03 14:26:41,398 - root - INFO - Batch 122: 73.4375% of accuracy; Mean pred prob: 0.8965539932250977
+2024-07-03 14:26:41,408 - root - INFO - Batch 123: 84.375% of accuracy; Mean pred prob: 0.9145401120185852
+2024-07-03 14:26:41,420 - root - INFO - Batch 124: 85.9375% of accuracy; Mean pred prob: 0.9059698581695557
+2024-07-03 14:26:41,430 - root - INFO - Batch 125: 85.9375% of accuracy; Mean pred prob: 0.9174981117248535
+2024-07-03 14:26:41,441 - root - INFO - Batch 126: 81.25% of accuracy; Mean pred prob: 0.9165011048316956
+2024-07-03 14:26:41,452 - root - INFO - Batch 127: 85.9375% of accuracy; Mean pred prob: 0.9311870336532593
+2024-07-03 14:26:41,463 - root - INFO - Batch 128: 76.5625% of accuracy; Mean pred prob: 0.8956674337387085
+2024-07-03 14:26:41,473 - root - INFO - Batch 129: 81.25% of accuracy; Mean pred prob: 0.8774853348731995
+2024-07-03 14:26:41,484 - root - INFO - Batch 130: 84.375% of accuracy; Mean pred prob: 0.91192626953125
+2024-07-03 14:26:41,494 - root - INFO - Batch 131: 79.6875% of accuracy; Mean pred prob: 0.9151650667190552
+2024-07-03 14:26:41,504 - root - INFO - Batch 132: 68.75% of accuracy; Mean pred prob: 0.8888164758682251
+2024-07-03 14:26:41,515 - root - INFO - Batch 133: 79.6875% of accuracy; Mean pred prob: 0.9148554801940918
+2024-07-03 14:26:41,525 - root - INFO - Batch 134: 82.8125% of accuracy; Mean pred prob: 0.913474440574646
+2024-07-03 14:26:41,536 - root - INFO - Batch 135: 79.6875% of accuracy; Mean pred prob: 0.9013674855232239
+2024-07-03 14:26:41,546 - root - INFO - Batch 136: 76.5625% of accuracy; Mean pred prob: 0.9102044701576233
+2024-07-03 14:26:41,556 - root - INFO - Batch 137: 84.375% of accuracy; Mean pred prob: 0.9121820330619812
+2024-07-03 14:26:41,568 - root - INFO - Batch 138: 90.625% of accuracy; Mean pred prob: 0.9225823283195496
+2024-07-03 14:26:41,578 - root - INFO - Batch 139: 84.375% of accuracy; Mean pred prob: 0.9210132360458374
+2024-07-03 14:26:41,588 - root - INFO - Batch 140: 84.375% of accuracy; Mean pred prob: 0.9183058738708496
+2024-07-03 14:26:41,599 - root - INFO - Batch 141: 78.125% of accuracy; Mean pred prob: 0.8982697129249573
+2024-07-03 14:26:41,609 - root - INFO - Batch 142: 82.8125% of accuracy; Mean pred prob: 0.9289709329605103
+2024-07-03 14:26:41,620 - root - INFO - Batch 143: 87.5% of accuracy; Mean pred prob: 0.9231922626495361
+2024-07-03 14:26:41,630 - root - INFO - Batch 144: 78.125% of accuracy; Mean pred prob: 0.8952063918113708
+2024-07-03 14:26:41,640 - root - INFO - Batch 145: 87.5% of accuracy; Mean pred prob: 0.919524610042572
+2024-07-03 14:26:41,652 - root - INFO - Batch 146: 85.9375% of accuracy; Mean pred prob: 0.9284169673919678
+2024-07-03 14:26:41,662 - root - INFO - Batch 147: 79.6875% of accuracy; Mean pred prob: 0.8947933912277222
+2024-07-03 14:26:41,672 - root - INFO - Batch 148: 81.25% of accuracy; Mean pred prob: 0.9240434169769287
+2024-07-03 14:26:41,683 - root - INFO - Batch 149: 84.375% of accuracy; Mean pred prob: 0.9339834451675415
+2024-07-03 14:26:41,693 - root - INFO - Batch 150: 87.5% of accuracy; Mean pred prob: 0.9083575010299683
+2024-07-03 14:26:41,704 - root - INFO - Batch 151: 85.9375% of accuracy; Mean pred prob: 0.8937839269638062
+2024-07-03 14:26:41,714 - root - INFO - Batch 152: 76.5625% of accuracy; Mean pred prob: 0.8714962005615234
+2024-07-03 14:26:41,724 - root - INFO - Batch 153: 71.875% of accuracy; Mean pred prob: 0.9109899997711182
+2024-07-03 14:26:41,736 - root - INFO - Batch 154: 90.625% of accuracy; Mean pred prob: 0.9205001592636108
+2024-07-03 14:26:41,746 - root - INFO - Batch 155: 78.125% of accuracy; Mean pred prob: 0.8882019519805908
+2024-07-03 14:26:41,751 - root - INFO - Batch 156: 75.0% of accuracy; Mean pred prob: 0.9090748429298401
+2024-07-03 14:26:41,751 - root - INFO - Accuracy: 81.71775477707006
+2024-07-03 14:26:41,751 - root - INFO - Number of correctly predicted samples: 8175
+2024-07-03 14:26:41,779 - root - INFO -  -> Loading cifar10 test dataset
+2024-07-03 14:26:42,062 - root - INFO -  ------------------ Model type: AlignedModel_resnet-resnet18 -----------------------------
+2024-07-03 14:26:42,062 - root - INFO - Model parameters: 
+2024-07-03 14:26:42,062 - root - INFO - lr: 0.001
+2024-07-03 14:26:42,062 - root - INFO - batch_size: 32
+2024-07-03 14:26:42,062 - root - INFO - epoch_freq: 40
+2024-07-03 14:26:42,062 - root - INFO - patience: 10
+2024-07-03 14:26:42,062 - root - INFO - min_delta: 0
+2024-07-03 14:26:42,062 - root - INFO - scheduler: False
+2024-07-03 14:26:42,062 - root - INFO - scheduler_step_size: None
+2024-07-03 14:26:42,062 - root - INFO - scheduler_gamma: None
+2024-07-03 14:26:42,062 - root - INFO - epochs: 200
+2024-07-03 14:26:42,062 - root - INFO - model_params: {'d_model': 512, 'actfun_a': 4, 'actfun_b': 1, 'n_classes': 10}
+2024-07-03 14:26:42,062 - root - INFO - encoder_params: {'d_model': 512}
+2024-07-03 14:26:42,062 - root - INFO - val_size: 0.2
+2024-07-03 14:26:42,062 - root - INFO - train_dataset: cifar10
+2024-07-03 14:26:42,063 - root - INFO - None
+2024-07-03 14:26:42,112 - root - INFO - Batch 0: 82.8125% of accuracy; Mean pred prob: 0.7853045463562012
+2024-07-03 14:26:42,122 - root - INFO - Batch 1: 82.8125% of accuracy; Mean pred prob: 0.8136396408081055
+2024-07-03 14:26:42,135 - root - INFO - Batch 2: 78.125% of accuracy; Mean pred prob: 0.8008034229278564
+2024-07-03 14:26:42,149 - root - INFO - Batch 3: 81.25% of accuracy; Mean pred prob: 0.7996296882629395
+2024-07-03 14:26:42,162 - root - INFO - Batch 4: 76.5625% of accuracy; Mean pred prob: 0.8133921027183533
+2024-07-03 14:26:42,172 - root - INFO - Batch 5: 85.9375% of accuracy; Mean pred prob: 0.801215410232544
+2024-07-03 14:26:42,183 - root - INFO - Batch 6: 75.0% of accuracy; Mean pred prob: 0.7875033020973206
+2024-07-03 14:26:42,194 - root - INFO - Batch 7: 81.25% of accuracy; Mean pred prob: 0.7839736342430115
+2024-07-03 14:26:42,204 - root - INFO - Batch 8: 89.0625% of accuracy; Mean pred prob: 0.8218718767166138
+2024-07-03 14:26:42,214 - root - INFO - Batch 9: 84.375% of accuracy; Mean pred prob: 0.8144782781600952
+2024-07-03 14:26:42,225 - root - INFO - Batch 10: 82.8125% of accuracy; Mean pred prob: 0.7970600128173828
+2024-07-03 14:26:42,236 - root - INFO - Batch 11: 81.25% of accuracy; Mean pred prob: 0.8002139329910278
+2024-07-03 14:26:42,246 - root - INFO - Batch 12: 76.5625% of accuracy; Mean pred prob: 0.7587398290634155
+2024-07-03 14:26:42,257 - root - INFO - Batch 13: 84.375% of accuracy; Mean pred prob: 0.7985131740570068
+2024-07-03 14:26:42,268 - root - INFO - Batch 14: 84.375% of accuracy; Mean pred prob: 0.7853057384490967
+2024-07-03 14:26:42,278 - root - INFO - Batch 15: 85.9375% of accuracy; Mean pred prob: 0.8510655164718628
+2024-07-03 14:26:42,288 - root - INFO - Batch 16: 82.8125% of accuracy; Mean pred prob: 0.8141632080078125
+2024-07-03 14:26:42,299 - root - INFO - Batch 17: 82.8125% of accuracy; Mean pred prob: 0.8107572793960571
+2024-07-03 14:26:42,310 - root - INFO - Batch 18: 81.25% of accuracy; Mean pred prob: 0.8388692140579224
+2024-07-03 14:26:42,320 - root - INFO - Batch 19: 75.0% of accuracy; Mean pred prob: 0.7963962554931641
+2024-07-03 14:26:42,330 - root - INFO - Batch 20: 87.5% of accuracy; Mean pred prob: 0.8325592875480652
+2024-07-03 14:26:42,341 - root - INFO - Batch 21: 81.25% of accuracy; Mean pred prob: 0.8232532739639282
+2024-07-03 14:26:42,352 - root - INFO - Batch 22: 84.375% of accuracy; Mean pred prob: 0.8203119039535522
+2024-07-03 14:26:42,362 - root - INFO - Batch 23: 82.8125% of accuracy; Mean pred prob: 0.7868711948394775
+2024-07-03 14:26:42,373 - root - INFO - Batch 24: 82.8125% of accuracy; Mean pred prob: 0.7757794260978699
+2024-07-03 14:26:42,384 - root - INFO - Batch 25: 76.5625% of accuracy; Mean pred prob: 0.8106153011322021
+2024-07-03 14:26:42,394 - root - INFO - Batch 26: 79.6875% of accuracy; Mean pred prob: 0.7946184277534485
+2024-07-03 14:26:42,404 - root - INFO - Batch 27: 73.4375% of accuracy; Mean pred prob: 0.778935432434082
+2024-07-03 14:26:42,415 - root - INFO - Batch 28: 82.8125% of accuracy; Mean pred prob: 0.7805001139640808
+2024-07-03 14:26:42,427 - root - INFO - Batch 29: 81.25% of accuracy; Mean pred prob: 0.8047717809677124
+2024-07-03 14:26:42,437 - root - INFO - Batch 30: 71.875% of accuracy; Mean pred prob: 0.7706233859062195
+2024-07-03 14:26:42,447 - root - INFO - Batch 31: 75.0% of accuracy; Mean pred prob: 0.8113471269607544
+2024-07-03 14:26:42,458 - root - INFO - Batch 32: 84.375% of accuracy; Mean pred prob: 0.813447117805481
+2024-07-03 14:26:42,469 - root - INFO - Batch 33: 84.375% of accuracy; Mean pred prob: 0.795835554599762
+2024-07-03 14:26:42,479 - root - INFO - Batch 34: 85.9375% of accuracy; Mean pred prob: 0.8365896940231323
+2024-07-03 14:26:42,489 - root - INFO - Batch 35: 68.75% of accuracy; Mean pred prob: 0.7981816530227661
+2024-07-03 14:26:42,500 - root - INFO - Batch 36: 85.9375% of accuracy; Mean pred prob: 0.8190129995346069
+2024-07-03 14:26:42,510 - root - INFO - Batch 37: 82.8125% of accuracy; Mean pred prob: 0.8126181364059448
+2024-07-03 14:26:42,521 - root - INFO - Batch 38: 75.0% of accuracy; Mean pred prob: 0.8101730346679688
+2024-07-03 14:26:42,531 - root - INFO - Batch 39: 65.625% of accuracy; Mean pred prob: 0.7599563002586365
+2024-07-03 14:26:42,541 - root - INFO - Batch 40: 82.8125% of accuracy; Mean pred prob: 0.779944658279419
+2024-07-03 14:26:42,552 - root - INFO - Batch 41: 79.6875% of accuracy; Mean pred prob: 0.7775141596794128
+2024-07-03 14:26:42,562 - root - INFO - Batch 42: 79.6875% of accuracy; Mean pred prob: 0.789894700050354
+2024-07-03 14:26:42,572 - root - INFO - Batch 43: 78.125% of accuracy; Mean pred prob: 0.8142346739768982
+2024-07-03 14:26:42,583 - root - INFO - Batch 44: 76.5625% of accuracy; Mean pred prob: 0.7827358841896057
+2024-07-03 14:26:42,594 - root - INFO - Batch 45: 84.375% of accuracy; Mean pred prob: 0.8064484596252441
+2024-07-03 14:26:42,604 - root - INFO - Batch 46: 79.6875% of accuracy; Mean pred prob: 0.7903085947036743
+2024-07-03 14:26:42,614 - root - INFO - Batch 47: 78.125% of accuracy; Mean pred prob: 0.8061321973800659
+2024-07-03 14:26:42,625 - root - INFO - Batch 48: 85.9375% of accuracy; Mean pred prob: 0.801959753036499
+2024-07-03 14:26:42,636 - root - INFO - Batch 49: 71.875% of accuracy; Mean pred prob: 0.8276057243347168
+2024-07-03 14:26:42,646 - root - INFO - Batch 50: 78.125% of accuracy; Mean pred prob: 0.7726870775222778
+2024-07-03 14:26:42,656 - root - INFO - Batch 51: 79.6875% of accuracy; Mean pred prob: 0.7863602638244629
+2024-07-03 14:26:42,667 - root - INFO - Batch 52: 79.6875% of accuracy; Mean pred prob: 0.7743146419525146
+2024-07-03 14:26:42,678 - root - INFO - Batch 53: 75.0% of accuracy; Mean pred prob: 0.8146135807037354
+2024-07-03 14:26:42,688 - root - INFO - Batch 54: 84.375% of accuracy; Mean pred prob: 0.7822695970535278
+2024-07-03 14:26:42,698 - root - INFO - Batch 55: 82.8125% of accuracy; Mean pred prob: 0.8296294212341309
+2024-07-03 14:26:42,709 - root - INFO - Batch 56: 79.6875% of accuracy; Mean pred prob: 0.7896080613136292
+2024-07-03 14:26:42,720 - root - INFO - Batch 57: 84.375% of accuracy; Mean pred prob: 0.8051791191101074
+2024-07-03 14:26:42,730 - root - INFO - Batch 58: 87.5% of accuracy; Mean pred prob: 0.7890489101409912
+2024-07-03 14:26:42,741 - root - INFO - Batch 59: 82.8125% of accuracy; Mean pred prob: 0.8001940250396729
+2024-07-03 14:26:42,752 - root - INFO - Batch 60: 82.8125% of accuracy; Mean pred prob: 0.848438560962677
+2024-07-03 14:26:42,763 - root - INFO - Batch 61: 82.8125% of accuracy; Mean pred prob: 0.8139256238937378
+2024-07-03 14:26:42,773 - root - INFO - Batch 62: 84.375% of accuracy; Mean pred prob: 0.825347900390625
+2024-07-03 14:26:42,784 - root - INFO - Batch 63: 82.8125% of accuracy; Mean pred prob: 0.820405125617981
+2024-07-03 14:26:42,795 - root - INFO - Batch 64: 76.5625% of accuracy; Mean pred prob: 0.8041629791259766
+2024-07-03 14:26:42,805 - root - INFO - Batch 65: 81.25% of accuracy; Mean pred prob: 0.823265552520752
+2024-07-03 14:26:42,815 - root - INFO - Batch 66: 84.375% of accuracy; Mean pred prob: 0.809809148311615
+2024-07-03 14:26:42,826 - root - INFO - Batch 67: 82.8125% of accuracy; Mean pred prob: 0.7926387190818787
+2024-07-03 14:26:42,837 - root - INFO - Batch 68: 90.625% of accuracy; Mean pred prob: 0.784479022026062
+2024-07-03 14:26:42,847 - root - INFO - Batch 69: 76.5625% of accuracy; Mean pred prob: 0.7775229215621948
+2024-07-03 14:26:42,858 - root - INFO - Batch 70: 84.375% of accuracy; Mean pred prob: 0.8133076429367065
+2024-07-03 14:26:42,869 - root - INFO - Batch 71: 78.125% of accuracy; Mean pred prob: 0.7622393369674683
+2024-07-03 14:26:42,879 - root - INFO - Batch 72: 75.0% of accuracy; Mean pred prob: 0.7935274243354797
+2024-07-03 14:26:42,889 - root - INFO - Batch 73: 84.375% of accuracy; Mean pred prob: 0.7989547252655029
+2024-07-03 14:26:42,900 - root - INFO - Batch 74: 75.0% of accuracy; Mean pred prob: 0.8103302121162415
+2024-07-03 14:26:42,911 - root - INFO - Batch 75: 87.5% of accuracy; Mean pred prob: 0.7909471392631531
+2024-07-03 14:26:42,921 - root - INFO - Batch 76: 81.25% of accuracy; Mean pred prob: 0.783837080001831
+2024-07-03 14:26:42,931 - root - INFO - Batch 77: 73.4375% of accuracy; Mean pred prob: 0.7677959203720093
+2024-07-03 14:26:42,942 - root - INFO - Batch 78: 79.6875% of accuracy; Mean pred prob: 0.7797991037368774
+2024-07-03 14:26:42,953 - root - INFO - Batch 79: 76.5625% of accuracy; Mean pred prob: 0.7968330383300781
+2024-07-03 14:26:42,963 - root - INFO - Batch 80: 89.0625% of accuracy; Mean pred prob: 0.8120574951171875
+2024-07-03 14:26:42,973 - root - INFO - Batch 81: 75.0% of accuracy; Mean pred prob: 0.7290502786636353
+2024-07-03 14:26:42,984 - root - INFO - Batch 82: 85.9375% of accuracy; Mean pred prob: 0.8168753385543823
+2024-07-03 14:26:42,995 - root - INFO - Batch 83: 82.8125% of accuracy; Mean pred prob: 0.8049383163452148
+2024-07-03 14:26:43,005 - root - INFO - Batch 84: 73.4375% of accuracy; Mean pred prob: 0.8290174007415771
+2024-07-03 14:26:43,016 - root - INFO - Batch 85: 85.9375% of accuracy; Mean pred prob: 0.7998900413513184
+2024-07-03 14:26:43,027 - root - INFO - Batch 86: 78.125% of accuracy; Mean pred prob: 0.7932498455047607
+2024-07-03 14:26:43,037 - root - INFO - Batch 87: 81.25% of accuracy; Mean pred prob: 0.7776386141777039
+2024-07-03 14:26:43,047 - root - INFO - Batch 88: 85.9375% of accuracy; Mean pred prob: 0.7511435747146606
+2024-07-03 14:26:43,058 - root - INFO - Batch 89: 85.9375% of accuracy; Mean pred prob: 0.7990998029708862
+2024-07-03 14:26:43,069 - root - INFO - Batch 90: 84.375% of accuracy; Mean pred prob: 0.794344425201416
+2024-07-03 14:26:43,079 - root - INFO - Batch 91: 73.4375% of accuracy; Mean pred prob: 0.7469248175621033
+2024-07-03 14:26:43,090 - root - INFO - Batch 92: 79.6875% of accuracy; Mean pred prob: 0.7848535776138306
+2024-07-03 14:26:43,101 - root - INFO - Batch 93: 84.375% of accuracy; Mean pred prob: 0.7855312824249268
+2024-07-03 14:26:43,111 - root - INFO - Batch 94: 75.0% of accuracy; Mean pred prob: 0.7458772659301758
+2024-07-03 14:26:43,121 - root - INFO - Batch 95: 87.5% of accuracy; Mean pred prob: 0.8058559894561768
+2024-07-03 14:26:43,132 - root - INFO - Batch 96: 81.25% of accuracy; Mean pred prob: 0.7902888655662537
+2024-07-03 14:26:43,143 - root - INFO - Batch 97: 87.5% of accuracy; Mean pred prob: 0.8083361387252808
+2024-07-03 14:26:43,153 - root - INFO - Batch 98: 87.5% of accuracy; Mean pred prob: 0.807845413684845
+2024-07-03 14:26:43,163 - root - INFO - Batch 99: 84.375% of accuracy; Mean pred prob: 0.813931941986084
+2024-07-03 14:26:43,174 - root - INFO - Batch 100: 84.375% of accuracy; Mean pred prob: 0.812557578086853
+2024-07-03 14:26:43,185 - root - INFO - Batch 101: 79.6875% of accuracy; Mean pred prob: 0.8062591552734375
+2024-07-03 14:26:43,195 - root - INFO - Batch 102: 82.8125% of accuracy; Mean pred prob: 0.7781381607055664
+2024-07-03 14:26:43,205 - root - INFO - Batch 103: 81.25% of accuracy; Mean pred prob: 0.7985232472419739
+2024-07-03 14:26:43,216 - root - INFO - Batch 104: 82.8125% of accuracy; Mean pred prob: 0.7930471301078796
+2024-07-03 14:26:43,227 - root - INFO - Batch 105: 79.6875% of accuracy; Mean pred prob: 0.7773830890655518
+2024-07-03 14:26:43,237 - root - INFO - Batch 106: 85.9375% of accuracy; Mean pred prob: 0.8400760889053345
+2024-07-03 14:26:43,247 - root - INFO - Batch 107: 81.25% of accuracy; Mean pred prob: 0.7663041353225708
+2024-07-03 14:26:43,258 - root - INFO - Batch 108: 73.4375% of accuracy; Mean pred prob: 0.7902745008468628
+2024-07-03 14:26:43,269 - root - INFO - Batch 109: 75.0% of accuracy; Mean pred prob: 0.7874346971511841
+2024-07-03 14:26:43,279 - root - INFO - Batch 110: 79.6875% of accuracy; Mean pred prob: 0.8442935943603516
+2024-07-03 14:26:43,289 - root - INFO - Batch 111: 82.8125% of accuracy; Mean pred prob: 0.7997205257415771
+2024-07-03 14:26:43,300 - root - INFO - Batch 112: 84.375% of accuracy; Mean pred prob: 0.8012536764144897
+2024-07-03 14:26:43,311 - root - INFO - Batch 113: 85.9375% of accuracy; Mean pred prob: 0.8042797446250916
+2024-07-03 14:26:43,321 - root - INFO - Batch 114: 89.0625% of accuracy; Mean pred prob: 0.842939555644989
+2024-07-03 14:26:43,332 - root - INFO - Batch 115: 68.75% of accuracy; Mean pred prob: 0.7874774932861328
+2024-07-03 14:26:43,343 - root - INFO - Batch 116: 79.6875% of accuracy; Mean pred prob: 0.8225141763687134
+2024-07-03 14:26:43,354 - root - INFO - Batch 117: 81.25% of accuracy; Mean pred prob: 0.8206332921981812
+2024-07-03 14:26:43,364 - root - INFO - Batch 118: 79.6875% of accuracy; Mean pred prob: 0.78763747215271
+2024-07-03 14:26:43,375 - root - INFO - Batch 119: 84.375% of accuracy; Mean pred prob: 0.8019645810127258
+2024-07-03 14:26:43,385 - root - INFO - Batch 120: 89.0625% of accuracy; Mean pred prob: 0.8022868633270264
+2024-07-03 14:26:43,396 - root - INFO - Batch 121: 68.75% of accuracy; Mean pred prob: 0.7709695100784302
+2024-07-03 14:26:43,406 - root - INFO - Batch 122: 76.5625% of accuracy; Mean pred prob: 0.8222228288650513
+2024-07-03 14:26:43,417 - root - INFO - Batch 123: 79.6875% of accuracy; Mean pred prob: 0.7702939510345459
+2024-07-03 14:26:43,427 - root - INFO - Batch 124: 82.8125% of accuracy; Mean pred prob: 0.8247860670089722
+2024-07-03 14:26:43,438 - root - INFO - Batch 125: 89.0625% of accuracy; Mean pred prob: 0.7812612056732178
+2024-07-03 14:26:43,448 - root - INFO - Batch 126: 79.6875% of accuracy; Mean pred prob: 0.7892247438430786
+2024-07-03 14:26:43,459 - root - INFO - Batch 127: 89.0625% of accuracy; Mean pred prob: 0.8183217644691467
+2024-07-03 14:26:43,470 - root - INFO - Batch 128: 81.25% of accuracy; Mean pred prob: 0.7995662093162537
+2024-07-03 14:26:43,480 - root - INFO - Batch 129: 75.0% of accuracy; Mean pred prob: 0.7158738970756531
+2024-07-03 14:26:43,491 - root - INFO - Batch 130: 84.375% of accuracy; Mean pred prob: 0.8099045753479004
+2024-07-03 14:26:43,502 - root - INFO - Batch 131: 82.8125% of accuracy; Mean pred prob: 0.8114218711853027
+2024-07-03 14:26:43,512 - root - INFO - Batch 132: 71.875% of accuracy; Mean pred prob: 0.8129947185516357
+2024-07-03 14:26:43,522 - root - INFO - Batch 133: 79.6875% of accuracy; Mean pred prob: 0.7972166538238525
+2024-07-03 14:26:43,533 - root - INFO - Batch 134: 76.5625% of accuracy; Mean pred prob: 0.8023828864097595
+2024-07-03 14:26:43,544 - root - INFO - Batch 135: 81.25% of accuracy; Mean pred prob: 0.8111774921417236
+2024-07-03 14:26:43,554 - root - INFO - Batch 136: 79.6875% of accuracy; Mean pred prob: 0.7963619232177734
+2024-07-03 14:26:43,564 - root - INFO - Batch 137: 78.125% of accuracy; Mean pred prob: 0.7681590914726257
+2024-07-03 14:26:43,576 - root - INFO - Batch 138: 89.0625% of accuracy; Mean pred prob: 0.8142207264900208
+2024-07-03 14:26:43,586 - root - INFO - Batch 139: 79.6875% of accuracy; Mean pred prob: 0.8048069477081299
+2024-07-03 14:26:43,597 - root - INFO - Batch 140: 78.125% of accuracy; Mean pred prob: 0.770578145980835
+2024-07-03 14:26:43,608 - root - INFO - Batch 141: 79.6875% of accuracy; Mean pred prob: 0.7959285974502563
+2024-07-03 14:26:43,619 - root - INFO - Batch 142: 87.5% of accuracy; Mean pred prob: 0.8047970533370972
+2024-07-03 14:26:43,629 - root - INFO - Batch 143: 89.0625% of accuracy; Mean pred prob: 0.8369160294532776
+2024-07-03 14:26:43,639 - root - INFO - Batch 144: 79.6875% of accuracy; Mean pred prob: 0.7968745827674866
+2024-07-03 14:26:43,650 - root - INFO - Batch 145: 81.25% of accuracy; Mean pred prob: 0.8225837349891663
+2024-07-03 14:26:43,661 - root - INFO - Batch 146: 81.25% of accuracy; Mean pred prob: 0.8081531524658203
+2024-07-03 14:26:43,671 - root - INFO - Batch 147: 84.375% of accuracy; Mean pred prob: 0.7465786933898926
+2024-07-03 14:26:43,681 - root - INFO - Batch 148: 81.25% of accuracy; Mean pred prob: 0.8235156536102295
+2024-07-03 14:26:43,692 - root - INFO - Batch 149: 85.9375% of accuracy; Mean pred prob: 0.805007815361023
+2024-07-03 14:26:43,703 - root - INFO - Batch 150: 78.125% of accuracy; Mean pred prob: 0.7864774465560913
+2024-07-03 14:26:43,713 - root - INFO - Batch 151: 85.9375% of accuracy; Mean pred prob: 0.7992490530014038
+2024-07-03 14:26:43,723 - root - INFO - Batch 152: 73.4375% of accuracy; Mean pred prob: 0.7741038799285889
+2024-07-03 14:26:43,734 - root - INFO - Batch 153: 70.3125% of accuracy; Mean pred prob: 0.7902413606643677
+2024-07-03 14:26:43,745 - root - INFO - Batch 154: 79.6875% of accuracy; Mean pred prob: 0.8102672100067139
+2024-07-03 14:26:43,755 - root - INFO - Batch 155: 75.0% of accuracy; Mean pred prob: 0.7979331016540527
+2024-07-03 14:26:43,759 - root - INFO - Batch 156: 75.0% of accuracy; Mean pred prob: 0.839718759059906
+2024-07-03 14:26:43,759 - root - INFO - Accuracy: 80.94148089171973
+2024-07-03 14:26:43,759 - root - INFO - Number of correctly predicted samples: 8097

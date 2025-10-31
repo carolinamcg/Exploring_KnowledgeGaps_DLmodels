@@ -1,0 +1,31 @@
+2024-10-28 09:37:10,128 - root - INFO -  -> Loading cifar10 test dataset with 'as gap'=True
+2024-10-28 09:37:10,415 - root - INFO -  ------------------ Model type: HumbleModel_vgg-vgg16 -----------------------------
+2024-10-28 09:37:10,415 - root - INFO - Model parameters: 
+2024-10-28 09:37:10,415 - root - INFO - lr: 0.001
+2024-10-28 09:37:10,415 - root - INFO - batch_size: 32
+2024-10-28 09:37:10,415 - root - INFO - epoch_freq: 40
+2024-10-28 09:37:10,415 - root - INFO - patience: 10
+2024-10-28 09:37:10,415 - root - INFO - min_delta: 0
+2024-10-28 09:37:10,415 - root - INFO - scheduler: False
+2024-10-28 09:37:10,415 - root - INFO - scheduler_step_size: None
+2024-10-28 09:37:10,415 - root - INFO - scheduler_gamma: None
+2024-10-28 09:37:10,415 - root - INFO - epochs: 200
+2024-10-28 09:37:10,415 - root - INFO - model_params: {'d_model': 512, 'large_logits_penal': 0, 'actfun_a': 5, 'actfun_b': 1, 'n_classes': 10}
+2024-10-28 09:37:10,415 - root - INFO - encoder_params: {'d_model': 512}
+2024-10-28 09:37:10,415 - root - INFO - val_size: 0.2
+2024-10-28 09:37:10,415 - root - INFO - train_dataset: MNIST
+2024-10-28 09:37:10,475 - root - INFO - None
+2024-10-28 09:37:21,155 - root - INFO - No of times the model predicted 1 class: 0.449; multiple classes: 0.0; no class: 0.551
+2024-10-28 09:37:21,155 - root - INFO - One Pred logits range: [0.15070214867591858, 0.999955415725708]
+Multi Preds logits range: [1000, -1000]
+None Preds logits range: [1.0002669095993042, 2.624499797821045]
+2024-10-28 09:37:21,156 - root - INFO - Mean 'probability' of predicted classes when only one class was predicted: 0.8123288750648499
+
+2024-10-28 09:37:21,156 - root - INFO - Gini coeff for Single pred:
+[min,max]=[(0.8555028607712095, 0.8987710842082284)];
+[mean-std, mean+std]=0.8829323117940077, 0.8969218033485039
+
+2024-10-28 09:37:21,157 - root - INFO - Gini coeff for None pred:
+[min,max]=[(0.25285479437427355, 0.882936723246873)];
+[mean-std, mean+std]=0.5669811919488614, 0.8337374316151933
+

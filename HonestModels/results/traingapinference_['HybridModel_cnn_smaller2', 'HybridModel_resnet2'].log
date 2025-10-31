@@ -1,0 +1,194 @@
+2024-07-08 12:13:37,075 - root - INFO -  -> Loading MNIST train dataset with 'as gap'=True
+2024-07-08 12:14:42,700 - root - INFO -  ------------------ Model type: HybridModel_cnn_smaller2-cnn -----------------------------
+2024-07-08 12:14:42,701 - root - INFO - Model parameters: 
+2024-07-08 12:14:42,701 - root - INFO - lr: 0.001
+2024-07-08 12:14:42,701 - root - INFO - batch_size: 32
+2024-07-08 12:14:42,701 - root - INFO - epoch_freq: 40
+2024-07-08 12:14:42,701 - root - INFO - patience: 10
+2024-07-08 12:14:42,701 - root - INFO - min_delta: 0
+2024-07-08 12:14:42,701 - root - INFO - scheduler: False
+2024-07-08 12:14:42,701 - root - INFO - scheduler_step_size: None
+2024-07-08 12:14:42,701 - root - INFO - scheduler_gamma: None
+2024-07-08 12:14:42,701 - root - INFO - epochs: 200
+2024-07-08 12:14:42,702 - root - INFO - model_params: {'d_model': 64, 'n_classes': 10}
+2024-07-08 12:14:42,702 - root - INFO - encoder_params: {'conv1': [16, 3, 1], 'conv2': [32, 3, 1], 'in_channels': 1, 'd_model': 64, 'dropout': False, 'silu': True, 'fc1_in': 1152}
+2024-07-08 12:14:42,702 - root - INFO - val_size: 0.2
+2024-07-08 12:14:42,702 - root - INFO - train_dataset: cifar10
+2024-07-08 12:14:42,808 - root - INFO - None
+2024-07-08 12:17:06,058 - root - INFO - No of times the model predicted 1 class: 0.5492833333333333; multiple classes: 0.0; no class: 0.45071666666666665
+2024-07-08 12:17:06,058 - root - INFO - One Pred logits range: [3.286475896835327, 30.43634605407715]
+Multi Preds logits range: [1000, -1000]
+None Preds logits range: [4.169925212860107, 37.1346549987793]
+2024-07-08 12:17:06,071 - root - INFO - Mean 'probability' of predicted classes when only one class was predicted: 0.6994039416313171
+
+2024-07-08 12:17:06,073 - root - INFO -  -> Loading MNIST train dataset with 'as gap'=True
+2024-07-08 12:23:31,525 - root - INFO -  ------------------ Model type: HybridModel_resnet2-resnet18 -----------------------------
+2024-07-08 12:23:31,525 - root - INFO - Model parameters: 
+2024-07-08 12:23:31,526 - root - INFO - lr: 0.001
+2024-07-08 12:23:31,526 - root - INFO - batch_size: 32
+2024-07-08 12:23:31,526 - root - INFO - epoch_freq: 40
+2024-07-08 12:23:31,526 - root - INFO - patience: 10
+2024-07-08 12:23:31,526 - root - INFO - min_delta: 0
+2024-07-08 12:23:31,526 - root - INFO - scheduler: False
+2024-07-08 12:23:31,526 - root - INFO - scheduler_step_size: None
+2024-07-08 12:23:31,526 - root - INFO - scheduler_gamma: None
+2024-07-08 12:23:31,526 - root - INFO - epochs: 200
+2024-07-08 12:23:31,526 - root - INFO - model_params: {'d_model': 512, 'n_classes': 10}
+2024-07-08 12:23:31,527 - root - INFO - encoder_params: {'d_model': 512}
+2024-07-08 12:23:31,527 - root - INFO - val_size: 0.2
+2024-07-08 12:23:31,527 - root - INFO - train_dataset: cifar10
+2024-07-08 12:23:31,547 - root - INFO - None
+2024-07-08 12:25:42,965 - root - INFO - No of times the model predicted 1 class: 0.6129166666666667; multiple classes: 0.0; no class: 0.38708333333333333
+2024-07-08 12:25:42,965 - root - INFO - One Pred logits range: [1.0639549493789673, 4.017706394195557]
+Multi Preds logits range: [1000, -1000]
+None Preds logits range: [2.0040876865386963, 7.702582359313965]
+2024-07-08 12:25:42,977 - root - INFO - Mean 'probability' of predicted classes when only one class was predicted: 0.7386346459388733
+
+2024-07-08 14:52:53,377 - root - INFO -  -> Loading MNIST train dataset with 'as gap'=True
+2024-07-08 14:52:53,425 - root - INFO -  ------------------ Model type: HybridModel_cnn_smaller2-cnn -----------------------------
+2024-07-08 14:52:53,425 - root - INFO - Model parameters: 
+2024-07-08 14:52:53,425 - root - INFO - lr: 0.001
+2024-07-08 14:52:53,425 - root - INFO - batch_size: 32
+2024-07-08 14:52:53,425 - root - INFO - epoch_freq: 40
+2024-07-08 14:52:53,425 - root - INFO - patience: 10
+2024-07-08 14:52:53,425 - root - INFO - min_delta: 0
+2024-07-08 14:52:53,426 - root - INFO - scheduler: False
+2024-07-08 14:52:53,426 - root - INFO - scheduler_step_size: None
+2024-07-08 14:52:53,426 - root - INFO - scheduler_gamma: None
+2024-07-08 14:52:53,426 - root - INFO - epochs: 200
+2024-07-08 14:52:53,426 - root - INFO - model_params: {'d_model': 64, 'n_classes': 10}
+2024-07-08 14:52:53,426 - root - INFO - encoder_params: {'conv1': [16, 3, 1], 'conv2': [32, 3, 1], 'in_channels': 1, 'd_model': 64, 'dropout': False, 'silu': True, 'fc1_in': 1152}
+2024-07-08 14:52:53,426 - root - INFO - val_size: 0.2
+2024-07-08 14:52:53,426 - root - INFO - train_dataset: cifar10
+2024-07-08 14:52:53,487 - root - INFO - None
+2024-07-08 14:55:41,422 - root - INFO -  -> Loading MNIST train dataset with 'as gap'=True
+2024-07-08 14:55:41,470 - root - INFO -  ------------------ Model type: HybridModel_cnn_smaller2-cnn -----------------------------
+2024-07-08 14:55:41,470 - root - INFO - Model parameters: 
+2024-07-08 14:55:41,470 - root - INFO - lr: 0.001
+2024-07-08 14:55:41,470 - root - INFO - batch_size: 32
+2024-07-08 14:55:41,470 - root - INFO - epoch_freq: 40
+2024-07-08 14:55:41,470 - root - INFO - patience: 10
+2024-07-08 14:55:41,470 - root - INFO - min_delta: 0
+2024-07-08 14:55:41,470 - root - INFO - scheduler: False
+2024-07-08 14:55:41,471 - root - INFO - scheduler_step_size: None
+2024-07-08 14:55:41,471 - root - INFO - scheduler_gamma: None
+2024-07-08 14:55:41,471 - root - INFO - epochs: 200
+2024-07-08 14:55:41,471 - root - INFO - model_params: {'d_model': 64, 'n_classes': 10}
+2024-07-08 14:55:41,471 - root - INFO - encoder_params: {'conv1': [16, 3, 1], 'conv2': [32, 3, 1], 'in_channels': 1, 'd_model': 64, 'dropout': False, 'silu': True, 'fc1_in': 1152}
+2024-07-08 14:55:41,471 - root - INFO - val_size: 0.2
+2024-07-08 14:55:41,471 - root - INFO - train_dataset: cifar10
+2024-07-08 14:55:41,531 - root - INFO - None
+2024-07-08 14:57:10,571 - root - INFO - No of times the model predicted 1 class: 0.5492833333333333; multiple classes: 0.0; no class: 0.45071666666666665
+2024-07-08 14:57:10,571 - root - INFO - One Pred logits range: [3.286475896835327, 30.43634605407715]
+Multi Preds logits range: [1000, -1000]
+None Preds logits range: [4.169925212860107, 37.1346549987793]
+2024-07-08 14:57:10,585 - root - INFO - Mean 'probability' of predicted classes when only one class was predicted: 0.6994039416313171
+
+2024-07-08 14:57:10,587 - root - INFO - Gini coeff for Single pred: [(0.4903152083978057, 0.8905104926020573)]; 0.7282710728142215+-0.07313810379922897
+
+2024-07-08 14:58:32,826 - root - INFO -  -> Loading MNIST train dataset with 'as gap'=True
+2024-07-08 14:58:32,873 - root - INFO -  ------------------ Model type: HybridModel_cnn_smaller2-cnn -----------------------------
+2024-07-08 14:58:32,873 - root - INFO - Model parameters: 
+2024-07-08 14:58:32,873 - root - INFO - lr: 0.001
+2024-07-08 14:58:32,874 - root - INFO - batch_size: 32
+2024-07-08 14:58:32,874 - root - INFO - epoch_freq: 40
+2024-07-08 14:58:32,874 - root - INFO - patience: 10
+2024-07-08 14:58:32,874 - root - INFO - min_delta: 0
+2024-07-08 14:58:32,874 - root - INFO - scheduler: False
+2024-07-08 14:58:32,874 - root - INFO - scheduler_step_size: None
+2024-07-08 14:58:32,874 - root - INFO - scheduler_gamma: None
+2024-07-08 14:58:32,874 - root - INFO - epochs: 200
+2024-07-08 14:58:32,874 - root - INFO - model_params: {'d_model': 64, 'n_classes': 10}
+2024-07-08 14:58:32,874 - root - INFO - encoder_params: {'conv1': [16, 3, 1], 'conv2': [32, 3, 1], 'in_channels': 1, 'd_model': 64, 'dropout': False, 'silu': True, 'fc1_in': 1152}
+2024-07-08 14:58:32,874 - root - INFO - val_size: 0.2
+2024-07-08 14:58:32,874 - root - INFO - train_dataset: cifar10
+2024-07-08 14:58:32,940 - root - INFO - None
+2024-07-08 14:59:23,412 - root - INFO - No of times the model predicted 1 class: 0.5492833333333333; multiple classes: 0.0; no class: 0.45071666666666665
+2024-07-08 14:59:23,412 - root - INFO - One Pred logits range: [3.286475896835327, 30.43634605407715]
+Multi Preds logits range: [1000, -1000]
+None Preds logits range: [4.169925212860107, 37.1346549987793]
+2024-07-08 14:59:23,426 - root - INFO - Mean 'probability' of predicted classes when only one class was predicted: 0.6994039416313171
+
+2024-07-08 14:59:23,427 - root - INFO - Gini coeff for Single pred: [(0.4903152083978057, 0.8905104926020573)]; 0.7282710728142215+-0.07313810379922897
+
+2024-07-08 14:59:23,428 - root - INFO - Gini coeff for None pred: [(0.2141146389829682, 0.7590362054326731)]; 0.5331193821412893+-0.09250912084636122
+
+2024-07-08 14:59:23,428 - root - INFO -  -> Loading MNIST train dataset with 'as gap'=True
+2024-07-08 14:59:23,544 - root - INFO -  ------------------ Model type: HybridModel_resnet2-resnet18 -----------------------------
+2024-07-08 14:59:23,544 - root - INFO - Model parameters: 
+2024-07-08 14:59:23,544 - root - INFO - lr: 0.001
+2024-07-08 14:59:23,544 - root - INFO - batch_size: 32
+2024-07-08 14:59:23,544 - root - INFO - epoch_freq: 40
+2024-07-08 14:59:23,544 - root - INFO - patience: 10
+2024-07-08 14:59:23,544 - root - INFO - min_delta: 0
+2024-07-08 14:59:23,544 - root - INFO - scheduler: False
+2024-07-08 14:59:23,544 - root - INFO - scheduler_step_size: None
+2024-07-08 14:59:23,544 - root - INFO - scheduler_gamma: None
+2024-07-08 14:59:23,544 - root - INFO - epochs: 200
+2024-07-08 14:59:23,545 - root - INFO - model_params: {'d_model': 512, 'n_classes': 10}
+2024-07-08 14:59:23,545 - root - INFO - encoder_params: {'d_model': 512}
+2024-07-08 14:59:23,545 - root - INFO - val_size: 0.2
+2024-07-08 14:59:23,545 - root - INFO - train_dataset: cifar10
+2024-07-08 14:59:23,554 - root - INFO - None
+2024-07-08 15:02:18,034 - root - INFO -  -> Loading MNIST train dataset with 'as gap'=True
+2024-07-08 15:02:18,084 - root - INFO -  ------------------ Model type: HybridModel_cnn_smaller2-cnn -----------------------------
+2024-07-08 15:02:18,084 - root - INFO - Model parameters: 
+2024-07-08 15:02:18,084 - root - INFO - lr: 0.001
+2024-07-08 15:02:18,084 - root - INFO - batch_size: 32
+2024-07-08 15:02:18,084 - root - INFO - epoch_freq: 40
+2024-07-08 15:02:18,084 - root - INFO - patience: 10
+2024-07-08 15:02:18,084 - root - INFO - min_delta: 0
+2024-07-08 15:02:18,084 - root - INFO - scheduler: False
+2024-07-08 15:02:18,084 - root - INFO - scheduler_step_size: None
+2024-07-08 15:02:18,084 - root - INFO - scheduler_gamma: None
+2024-07-08 15:02:18,084 - root - INFO - epochs: 200
+2024-07-08 15:02:18,084 - root - INFO - model_params: {'d_model': 64, 'n_classes': 10}
+2024-07-08 15:02:18,084 - root - INFO - encoder_params: {'conv1': [16, 3, 1], 'conv2': [32, 3, 1], 'in_channels': 1, 'd_model': 64, 'dropout': False, 'silu': True, 'fc1_in': 1152}
+2024-07-08 15:02:18,084 - root - INFO - val_size: 0.2
+2024-07-08 15:02:18,085 - root - INFO - train_dataset: cifar10
+2024-07-08 15:02:18,151 - root - INFO - None
+2024-07-08 15:03:08,552 - root - INFO - No of times the model predicted 1 class: 0.5492833333333333; multiple classes: 0.0; no class: 0.45071666666666665
+2024-07-08 15:03:08,553 - root - INFO - One Pred logits range: [3.286475896835327, 30.43634605407715]
+Multi Preds logits range: [1000, -1000]
+None Preds logits range: [4.169925212860107, 37.1346549987793]
+2024-07-08 15:03:08,566 - root - INFO - Mean 'probability' of predicted classes when only one class was predicted: 0.6994039416313171
+
+2024-07-08 15:03:08,568 - root - INFO - Gini coeff for Single pred:
+[min,max]=[(0.4903152083978057, 0.8905104926020573)];
+[mean-std, mean+std]=0.6551329690149925, 0.8014091766134506
+
+2024-07-08 15:03:08,569 - root - INFO - Gini coeff for None pred:
+[min,max]=[(0.2141146389829682, 0.7590362054326731)];
+[mean-std, mean+std]=0.4406102612949281, 0.6256285029876505
+
+2024-07-08 15:03:08,569 - root - INFO -  -> Loading MNIST train dataset with 'as gap'=True
+2024-07-08 15:03:08,671 - root - INFO -  ------------------ Model type: HybridModel_resnet2-resnet18 -----------------------------
+2024-07-08 15:03:08,671 - root - INFO - Model parameters: 
+2024-07-08 15:03:08,671 - root - INFO - lr: 0.001
+2024-07-08 15:03:08,671 - root - INFO - batch_size: 32
+2024-07-08 15:03:08,671 - root - INFO - epoch_freq: 40
+2024-07-08 15:03:08,671 - root - INFO - patience: 10
+2024-07-08 15:03:08,672 - root - INFO - min_delta: 0
+2024-07-08 15:03:08,672 - root - INFO - scheduler: False
+2024-07-08 15:03:08,672 - root - INFO - scheduler_step_size: None
+2024-07-08 15:03:08,672 - root - INFO - scheduler_gamma: None
+2024-07-08 15:03:08,672 - root - INFO - epochs: 200
+2024-07-08 15:03:08,672 - root - INFO - model_params: {'d_model': 512, 'n_classes': 10}
+2024-07-08 15:03:08,672 - root - INFO - encoder_params: {'d_model': 512}
+2024-07-08 15:03:08,672 - root - INFO - val_size: 0.2
+2024-07-08 15:03:08,672 - root - INFO - train_dataset: cifar10
+2024-07-08 15:03:08,682 - root - INFO - None
+2024-07-08 15:05:27,572 - root - INFO - No of times the model predicted 1 class: 0.6129166666666667; multiple classes: 0.0; no class: 0.38708333333333333
+2024-07-08 15:05:27,572 - root - INFO - One Pred logits range: [1.0639549493789673, 4.017706394195557]
+Multi Preds logits range: [1000, -1000]
+None Preds logits range: [2.0040876865386963, 7.702582359313965]
+2024-07-08 15:05:27,589 - root - INFO - Mean 'probability' of predicted classes when only one class was predicted: 0.7386346459388733
+
+2024-07-08 15:05:27,590 - root - INFO - Gini coeff for Single pred:
+[min,max]=[(0.4993378896266222, 0.84364805072546)];
+[mean-std, mean+std]=0.657705759141296, 0.8084836992110074
+
+2024-07-08 15:05:27,592 - root - INFO - Gini coeff for None pred:
+[min,max]=[(0.23857909925282, 0.7116574775966283)];
+[mean-std, mean+std]=0.4598774024536577, 0.5995669925149117
+
